@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T07:47:07.626464+00:00",
+    "generated_at": "2026-11-30T08:47:39.517754+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年11月27号 16:19AI 日报AI日报：豆包独家接入剪映；腾讯混元发布 Hy3D 3.6；月之暗面开放 Kimi 科研支持计划查看日报",
-        "link": "https://www.aibase.com/daily/32578"
+        "title": "2026年11月30号 16:03AI 日报AI日报：ChatGPT 上线四周年；腾讯发布AI原生语音助手 Chatterfly；千问发布Qwen-Audio-3.1-Live查看日报",
+        "link": "https://www.aibase.com/daily/32610"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-          "link": "https://www.aibase.com/news/32577",
-          "date": "2026年11月27号 16:19",
+          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+          "link": "https://www.aibase.com/news/32606",
+          "date": "2026年11月30号 16:03",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "豆包独家接入剪映，用“对话式交互”重塑视频创作工作流",
-          "link": "https://www.aibase.com/news/32576",
-          "date": "2026年11月27号 16:19",
+          "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
+          "link": "https://www.aibase.com/news/32603",
+          "date": "2026年11月30号 16:03",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌修复 Chrome Gemini 内存问题：单个标签页曾吃掉 8.4GB，未登录会话也能涨到 1.3GB",
-          "link": "https://www.aibase.com/news/32575",
-          "date": "2026年11月27号 16:19",
+          "title": "腾讯微信开源电商多模态模型WeMM-Ecom",
+          "link": "https://www.aibase.com/news/32602",
+          "date": "2026年11月30号 16:03",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-          "link": "https://www.aibase.com/news/32574",
-          "date": "2026年11月27号 16:19",
+          "title": "腾讯发布 AI 原生语音助手 Chatterfly：Windows/macOS/Android/iOS 四端首发，鸿蒙版“即将发布”",
+          "link": "https://www.aibase.com/news/32600",
+          "date": "2026年11月30号 16:03",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "首个农耕文明大模型“天稷”发布，用 8000 万条数据缝合“古今农业”的断裂带",
-          "link": "https://www.aibase.com/news/32573",
-          "date": "2026年11月27号 16:19",
+          "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
+          "link": "https://www.aibase.com/news/32599",
+          "date": "2026年11月30号 16:03",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "月之暗面开放 Kimi 科研支持计划：面向自然科学与工程学科，送 API 额度和技术支持",
-          "link": "https://www.aibase.com/news/32570",
-          "date": "2026年11月27号 16:19",
+          "title": "腾讯 AI 生产力补上语音入口，AI 原生语音助手 Chatterfly 正式发布",
+          "link": "https://www.aibase.com/news/32598",
+          "date": "2026年11月30号 16:03",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-          "link": "https://www.aibase.com/news/32569",
-          "date": "2026年11月27号 16:19",
+          "title": "淘宝、抖音、小红书商家可领!千问办公免费开放2000积分权益",
+          "link": "https://www.aibase.com/news/32597",
+          "date": "2026年11月30号 16:03",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-          "link": "https://www.aibase.com/news/32567",
-          "date": "2026年11月27号 16:19",
+          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
+          "link": "https://www.aibase.com/news/32595",
+          "date": "2026年11月30号 16:03",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "RAG vs. MeMo RAG, clearly explained!",
+          "link": "https://blog.dailydoseofds.com/p/rag-vs-memo-rag-clearly-explained",
+          "date": "Sun, 29 Nov 2026 22:20:10 GMT",
+          "note": "...explained visually (brilliant new research from MIT)."
+        },
         {
           "title": "Test Agents Using Agents",
           "link": "https://blog.dailydoseofds.com/p/test-agents-using-agents-528",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/k-means-vs-e-means-clearly-explained",
           "date": "Fri, 20 Nov 2026 23:47:29 GMT",
           "note": "...explained visually (and a Google paper on RSI worth bookmarking)."
-        },
-        {
-          "title": "Vibe Coding Has a Blind Spot",
-          "link": "https://blog.dailydoseofds.com/p/vibe-coding-has-a-blind-spot",
-          "date": "Fri, 20 Nov 2026 00:43:42 GMT",
-          "note": "...plus a Deepnote upgrade that lets coding agents share one live data app."
         }
       ]
     },
