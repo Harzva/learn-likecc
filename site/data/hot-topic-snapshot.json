@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T08:47:39.517754+00:00",
+    "generated_at": "2026-12-01T16:21:04.141125+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年11月30号 16:03AI 日报AI日报：ChatGPT 上线四周年；腾讯发布AI原生语音助手 Chatterfly；千问发布Qwen-Audio-3.1-Live查看日报",
-        "link": "https://www.aibase.com/daily/32610"
+        "title": "2026年12月1号 16:11AI 日报AI日报：阶跃星辰 Step 5 发布；Cursor 更名 Grok Build；火山引擎发布豆包语音合成模型Seed TTS3.0查看日报",
+        "link": "https://www.aibase.com/daily/32639"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-          "link": "https://www.aibase.com/news/32606",
-          "date": "2026年11月30号 16:03",
+          "title": "AI日报：阶跃星辰 Step 5 发布；Cursor 更名 Grok Build；火山引擎发布豆包语音合成模型Seed TTS3.0",
+          "link": "https://www.aibase.com/news/32639",
+          "date": "2026年12月1号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-          "link": "https://www.aibase.com/news/32603",
-          "date": "2026年11月30号 16:03",
+          "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+          "link": "https://www.aibase.com/news/32638",
+          "date": "2026年12月1号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯微信开源电商多模态模型WeMM-Ecom",
-          "link": "https://www.aibase.com/news/32602",
-          "date": "2026年11月30号 16:03",
+          "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+          "link": "https://www.aibase.com/news/32636",
+          "date": "2026年12月1号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯发布 AI 原生语音助手 Chatterfly：Windows/macOS/Android/iOS 四端首发，鸿蒙版“即将发布”",
-          "link": "https://www.aibase.com/news/32600",
-          "date": "2026年11月30号 16:03",
+          "title": "火山引擎发布豆包语音合成模型Seed TTS3.0:原生80+情感标签、1000+官方音色",
+          "link": "https://www.aibase.com/news/32631",
+          "date": "2026年12月1号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-          "link": "https://www.aibase.com/news/32599",
-          "date": "2026年11月30号 16:03",
+          "title": "阶跃星辰 Step 5 发布：智能指数 29 分跳至 40 分，API 成本直降 36%",
+          "link": "https://www.aibase.com/news/32630",
+          "date": "2026年12月1号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯 AI 生产力补上语音入口，AI 原生语音助手 Chatterfly 正式发布",
-          "link": "https://www.aibase.com/news/32598",
-          "date": "2026年11月30号 16:03",
+          "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "link": "https://www.aibase.com/news/32628",
+          "date": "2026年12月1号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "淘宝、抖音、小红书商家可领!千问办公免费开放2000积分权益",
-          "link": "https://www.aibase.com/news/32597",
-          "date": "2026年11月30号 16:03",
+          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+          "link": "https://www.aibase.com/news/32625",
+          "date": "2026年12月1号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
-          "link": "https://www.aibase.com/news/32595",
-          "date": "2026年11月30号 16:03",
+          "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
+          "link": "https://www.aibase.com/news/32624",
+          "date": "2026年12月1号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "[LAST CHANCE] Only 9 hours left...",
+          "link": "https://blog.dailydoseofds.com/p/last-chance-only-9-hours-left",
+          "date": "Mon, 30 Nov 2026 17:00:48 GMT",
+          "note": "Last chance to unlock lifetime access before 50% price increase."
+        },
         {
           "title": "RAG vs. MeMo RAG, clearly explained!",
           "link": "https://blog.dailydoseofds.com/p/rag-vs-memo-rag-clearly-explained",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/moving-from-rag-apps-to-rag-systems-465",
           "date": "Mon, 23 Nov 2026 00:07:37 GMT",
           "note": "A developer-focused guide to retrieval drift, embedding migrations, and answer verification."
-        },
-        {
-          "title": "K-means vs. E-means, clearly explained",
-          "link": "https://blog.dailydoseofds.com/p/k-means-vs-e-means-clearly-explained",
-          "date": "Fri, 20 Nov 2026 23:47:29 GMT",
-          "note": "...explained visually (and a Google paper on RSI worth bookmarking)."
         }
       ]
     },
@@ -148,6 +148,42 @@
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
         {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "date": "Tue, 01 Dec 2026 15:56:55 GMT",
+          "note": ""
+        },
+        {
+          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "date": "Tue, 01 Dec 2026 15:50:26 GMT",
+          "note": ""
+        },
+        {
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "date": "Mon, 30 Nov 2026 22:15:02 GMT",
+          "note": ""
+        },
+        {
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "date": "Mon, 30 Nov 2026 15:10:01 GMT",
+          "note": ""
+        },
+        {
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "link": "https://huggingface.co/blog/nvidia/autofa",
+          "date": "Mon, 30 Nov 2026 13:56:10 GMT",
+          "note": ""
+        },
+        {
+          "title": "Edge AI in wonderland",
+          "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "date": "Mon, 30 Nov 2026 11:16:32 GMT",
+          "note": ""
+        },
+        {
           "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
           "link": "https://huggingface.co/blog/video-trainium3",
           "date": "Fri, 27 Nov 2026 00:00:00 GMT",
@@ -157,42 +193,6 @@
           "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
           "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
           "date": "Thu, 26 Nov 2026 11:37:17 GMT",
-          "note": ""
-        },
-        {
-          "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-          "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-          "date": "Thu, 26 Nov 2026 05:05:36 GMT",
-          "note": ""
-        },
-        {
-          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-          "link": "https://huggingface.co/blog/training-swarms",
-          "date": "Thu, 26 Nov 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Where scientists draw the line on AI agents",
-          "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-          "date": "Wed, 25 Nov 2026 18:52:55 GMT",
-          "note": ""
-        },
-        {
-          "title": "An Indic Voice Agent with CUGA",
-          "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-          "date": "Wed, 25 Nov 2026 10:22:09 GMT",
-          "note": ""
-        },
-        {
-          "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-          "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-          "date": "Wed, 25 Nov 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "How to build and maintain an agentic evaluation",
-          "link": "https://huggingface.co/blog/agentic-evals",
-          "date": "Mon, 23 Nov 2026 00:00:00 GMT",
           "note": ""
         }
       ]
