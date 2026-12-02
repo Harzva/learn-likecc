@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T16:21:04.141125+00:00",
+    "generated_at": "2026-12-02T21:48:09.793839+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月1号 16:11AI 日报AI日报：阶跃星辰 Step 5 发布；Cursor 更名 Grok Build；火山引擎发布豆包语音合成模型Seed TTS3.0查看日报",
-        "link": "https://www.aibase.com/daily/32639"
+        "title": "2026年12月2号 15:57AI 日报AI日报：字节CapCut接入美国版ChatGPT;新型木马盯上 AI Skills;阿里 Qoder 发布 QBot查看日报",
+        "link": "https://www.aibase.com/daily/32666"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：阶跃星辰 Step 5 发布；Cursor 更名 Grok Build；火山引擎发布豆包语音合成模型Seed TTS3.0",
-          "link": "https://www.aibase.com/news/32639",
-          "date": "2026年12月1号 16:11",
+          "title": "AI日报：字节CapCut接入美国版ChatGPT;新型木马盯上 AI Skills;阿里 Qoder 发布 QBot",
+          "link": "https://www.aibase.com/news/32666",
+          "date": "2026年12月2号 15:57",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
-          "link": "https://www.aibase.com/news/32638",
-          "date": "2026年12月1号 16:11",
+          "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+          "link": "https://www.aibase.com/news/32662",
+          "date": "2026年12月2号 15:57",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
-          "link": "https://www.aibase.com/news/32636",
-          "date": "2026年12月1号 16:11",
+          "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+          "link": "https://www.aibase.com/news/32660",
+          "date": "2026年12月2号 15:57",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "火山引擎发布豆包语音合成模型Seed TTS3.0:原生80+情感标签、1000+官方音色",
-          "link": "https://www.aibase.com/news/32631",
-          "date": "2026年12月1号 16:11",
+          "title": "阿里 Qoder 发布 QBot：一支 7×24 在线的 AI 团队，电脑关机任务照跑",
+          "link": "https://www.aibase.com/news/32658",
+          "date": "2026年12月2号 15:57",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "阶跃星辰 Step 5 发布：智能指数 29 分跳至 40 分，API 成本直降 36%",
-          "link": "https://www.aibase.com/news/32630",
-          "date": "2026年12月1号 16:11",
+          "title": "谷歌 DeepMind 开源 CellGemma：百万次模拟让耐药癌细胞对 CAR-T 疗法重新敏感",
+          "link": "https://www.aibase.com/news/32656",
+          "date": "2026年12月2号 15:57",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-          "link": "https://www.aibase.com/news/32628",
-          "date": "2026年12月1号 16:11",
+          "title": "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
+          "link": "https://www.aibase.com/news/32652",
+          "date": "2026年12月2号 15:57",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-          "link": "https://www.aibase.com/news/32625",
-          "date": "2026年12月1号 16:11",
+          "title": "Meta 推出 AI 挂件 Muse Charm：299 美元独立联网使用，AI 助手还能自己下单",
+          "link": "https://www.aibase.com/news/32651",
+          "date": "2026年12月2号 15:57",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
-          "link": "https://www.aibase.com/news/32624",
-          "date": "2026年12月1号 16:11",
+          "title": "周活12亿遇上月活7亿:字节CapCut接入美国版ChatGPT，解锁对话式视频粗剪",
+          "link": "https://www.aibase.com/news/32645",
+          "date": "2026年12月2号 15:57",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "How to actually read an LLM’s name",
+          "link": "https://blog.dailydoseofds.com/p/how-to-actually-read-an-llms-name",
+          "date": "Tue, 01 Dec 2026 23:47:20 GMT",
+          "note": "...explained visually (a practical guide to picking the right GGUF download)."
+        },
         {
           "title": "[LAST CHANCE] Only 9 hours left...",
           "link": "https://blog.dailydoseofds.com/p/last-chance-only-9-hours-left",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/youre-using-coding-agents-at-half",
           "date": "Mon, 23 Nov 2026 22:23:32 GMT",
           "note": "...plus a major agent memory upgrade!"
-        },
-        {
-          "title": "Moving from RAG Apps to RAG Systems Engineering",
-          "link": "https://blog.dailydoseofds.com/p/moving-from-rag-apps-to-rag-systems-465",
-          "date": "Mon, 23 Nov 2026 00:07:37 GMT",
-          "note": "A developer-focused guide to retrieval drift, embedding migrations, and answer verification."
         }
       ]
     },
@@ -148,9 +148,15 @@
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
         {
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "date": "Tue, 01 Dec 2026 15:56:55 GMT",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "link": "https://huggingface.co/blog/allenai/molmoweb2",
+          "date": "Wed, 02 Dec 2026 15:59:23 GMT",
+          "note": ""
+        },
+        {
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "date": "Wed, 02 Dec 2026 15:06:47 GMT",
           "note": ""
         },
         {
@@ -187,12 +193,6 @@
           "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
           "link": "https://huggingface.co/blog/video-trainium3",
           "date": "Fri, 27 Nov 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-          "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-          "date": "Thu, 26 Nov 2026 11:37:17 GMT",
           "note": ""
         }
       ]
