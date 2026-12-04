@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T21:48:09.793839+00:00",
+    "generated_at": "2026-12-04T01:17:13.825238+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月2号 15:57AI 日报AI日报：字节CapCut接入美国版ChatGPT;新型木马盯上 AI Skills;阿里 Qoder 发布 QBot查看日报",
-        "link": "https://www.aibase.com/daily/32666"
+        "title": "2026年12月3号 16:07AI 日报AI日报：即梦PC客户端正式上线；谷歌发布音频模型Gemini4 Live；豆包工作推出“AI 同事”查看日报",
+        "link": "https://www.aibase.com/daily/32692"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：字节CapCut接入美国版ChatGPT;新型木马盯上 AI Skills;阿里 Qoder 发布 QBot",
-          "link": "https://www.aibase.com/news/32666",
-          "date": "2026年12月2号 15:57",
+          "title": "AI日报：即梦PC客户端正式上线；谷歌发布音频模型Gemini4 Live；豆包工作推出“AI 同事”",
+          "link": "https://www.aibase.com/news/32692",
+          "date": "2026年12月3号 16:07",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
-          "link": "https://www.aibase.com/news/32662",
-          "date": "2026年12月2号 15:57",
+          "title": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
+          "link": "https://www.aibase.com/news/32687",
+          "date": "2026年12月3号 16:07",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
-          "link": "https://www.aibase.com/news/32660",
-          "date": "2026年12月2号 15:57",
+          "title": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
+          "link": "https://www.aibase.com/news/32685",
+          "date": "2026年12月3号 16:07",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "阿里 Qoder 发布 QBot：一支 7×24 在线的 AI 团队，电脑关机任务照跑",
-          "link": "https://www.aibase.com/news/32658",
-          "date": "2026年12月2号 15:57",
+          "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "link": "https://www.aibase.com/news/32683",
+          "date": "2026年12月3号 16:07",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌 DeepMind 开源 CellGemma：百万次模拟让耐药癌细胞对 CAR-T 疗法重新敏感",
-          "link": "https://www.aibase.com/news/32656",
-          "date": "2026年12月2号 15:57",
+          "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+          "link": "https://www.aibase.com/news/32682",
+          "date": "2026年12月3号 16:07",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
-          "link": "https://www.aibase.com/news/32652",
-          "date": "2026年12月2号 15:57",
+          "title": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
+          "link": "https://www.aibase.com/news/32679",
+          "date": "2026年12月3号 16:07",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Meta 推出 AI 挂件 Muse Charm：299 美元独立联网使用，AI 助手还能自己下单",
-          "link": "https://www.aibase.com/news/32651",
-          "date": "2026年12月2号 15:57",
+          "title": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
+          "link": "https://www.aibase.com/news/32678",
+          "date": "2026年12月3号 16:07",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "周活12亿遇上月活7亿:字节CapCut接入美国版ChatGPT，解锁对话式视频粗剪",
-          "link": "https://www.aibase.com/news/32645",
-          "date": "2026年12月2号 15:57",
+          "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
+          "link": "https://www.aibase.com/news/32676",
+          "date": "2026年12月3号 16:07",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,18 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "Why Your Graph Database Is Slow",
+          "link": "https://blog.dailydoseofds.com/p/why-your-graph-database-is-slow-caa",
+          "date": "Thu, 03 Dec 2026 22:25:55 GMT",
+          "note": "...and how linear algebra fixes it (explained with code)!"
+        },
+        {
+          "title": "Training an LLM to Generate Reliable Structured Output",
+          "link": "https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897",
+          "date": "Thu, 03 Dec 2026 00:03:20 GMT",
+          "note": "Full RL pipeline, explained with hands-on code."
+        },
         {
           "title": "How to actually read an LLM’s name",
           "link": "https://blog.dailydoseofds.com/p/how-to-actually-read-an-llms-name",
@@ -119,18 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/16-policy-optimization-methods-for-8e6",
           "date": "Thu, 26 Nov 2026 00:13:03 GMT",
           "note": "...plus an open-source engine that streams 180B-class models from an SSD."
-        },
-        {
-          "title": "KV cache-aware load balancing, clearly explained:",
-          "link": "https://blog.dailydoseofds.com/p/kv-cache-aware-load-balancing-clearly",
-          "date": "Wed, 25 Nov 2026 00:59:01 GMT",
-          "note": "...popularly asked in LLM interviews (explained with video)."
-        },
-        {
-          "title": "You’re Using Coding Agents At Half Their Power",
-          "link": "https://blog.dailydoseofds.com/p/youre-using-coding-agents-at-half",
-          "date": "Mon, 23 Nov 2026 22:23:32 GMT",
-          "note": "...plus a major agent memory upgrade!"
         }
       ]
     },
@@ -148,15 +148,27 @@
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
         {
-          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "link": "https://huggingface.co/blog/allenai/molmoweb2",
-          "date": "Wed, 02 Dec 2026 15:59:23 GMT",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "link": "https://huggingface.co/blog/allenai/molmo3",
+          "date": "Thu, 03 Dec 2026 15:55:32 GMT",
+          "note": ""
+        },
+        {
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "date": "Thu, 03 Dec 2026 05:01:31 GMT",
           "note": ""
         },
         {
           "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
           "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
           "date": "Wed, 02 Dec 2026 15:06:47 GMT",
+          "note": ""
+        },
+        {
+          "title": "Voice Code Bench joins the Open ASR Leaderboard",
+          "link": "https://huggingface.co/blog/voice-code-bench",
+          "date": "Wed, 02 Dec 2026 00:00:00 GMT",
           "note": ""
         },
         {
@@ -181,18 +193,6 @@
           "title": "AutoFA: Towards Targeted AI Improvement",
           "link": "https://huggingface.co/blog/nvidia/autofa",
           "date": "Mon, 30 Nov 2026 13:56:10 GMT",
-          "note": ""
-        },
-        {
-          "title": "Edge AI in wonderland",
-          "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "date": "Mon, 30 Nov 2026 11:16:32 GMT",
-          "note": ""
-        },
-        {
-          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "link": "https://huggingface.co/blog/video-trainium3",
-          "date": "Fri, 27 Nov 2026 00:00:00 GMT",
           "note": ""
         }
       ]
