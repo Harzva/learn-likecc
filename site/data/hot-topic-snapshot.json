@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T01:17:13.825238+00:00",
+    "generated_at": "2026-12-05T08:10:10.170139+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月3号 16:07AI 日报AI日报：即梦PC客户端正式上线；谷歌发布音频模型Gemini4 Live；豆包工作推出“AI 同事”查看日报",
-        "link": "https://www.aibase.com/daily/32692"
+        "title": "2026年12月4号 16:13AI 日报AI日报：MiniMax 发布 M4模型；千问开源Qwen4-35B-A3B；谷歌推 AI 创作工具 Pillowfort查看日报",
+        "link": "https://www.aibase.com/daily/32718"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：即梦PC客户端正式上线；谷歌发布音频模型Gemini4 Live；豆包工作推出“AI 同事”",
-          "link": "https://www.aibase.com/news/32692",
-          "date": "2026年12月3号 16:07",
+          "title": "AI日报：MiniMax 发布 M4模型；千问开源Qwen4-35B-A3B；谷歌推 AI 创作工具 Pillowfort",
+          "link": "https://www.aibase.com/news/32718",
+          "date": "2026年12月4号 16:13",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
-          "link": "https://www.aibase.com/news/32687",
-          "date": "2026年12月3号 16:07",
+          "title": "火山引擎声明Seedance API无授权代理，非官方接口诈骗涉700余万元",
+          "link": "https://www.aibase.com/news/32713",
+          "date": "2026年12月4号 16:13",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
-          "link": "https://www.aibase.com/news/32685",
-          "date": "2026年12月3号 16:07",
+          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
+          "link": "https://www.aibase.com/news/32712",
+          "date": "2026年12月4号 16:13",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
-          "link": "https://www.aibase.com/news/32683",
-          "date": "2026年12月3号 16:07",
+          "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "link": "https://www.aibase.com/news/32711",
+          "date": "2026年12月4号 16:13",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
-          "link": "https://www.aibase.com/news/32682",
-          "date": "2026年12月3号 16:07",
+          "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
+          "link": "https://www.aibase.com/news/32710",
+          "date": "2026年12月4号 16:13",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
-          "link": "https://www.aibase.com/news/32679",
-          "date": "2026年12月3号 16:07",
+          "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
+          "link": "https://www.aibase.com/news/32709",
+          "date": "2026年12月4号 16:13",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
-          "link": "https://www.aibase.com/news/32678",
-          "date": "2026年12月3号 16:07",
+          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+          "link": "https://www.aibase.com/news/32702",
+          "date": "2026年12月4号 16:13",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
-          "link": "https://www.aibase.com/news/32676",
-          "date": "2026年12月3号 16:07",
+          "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+          "link": "https://www.aibase.com/news/32701",
+          "date": "2026年12月4号 16:13",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "What happens when an LLM server runs out of KV cache memory?",
+          "link": "https://blog.dailydoseofds.com/p/what-happens-when-an-llm-server-runs",
+          "date": "Sat, 05 Dec 2026 00:26:20 GMT",
+          "note": "A popular LLM interview question."
+        },
         {
           "title": "Why Your Graph Database Is Slow",
           "link": "https://blog.dailydoseofds.com/p/why-your-graph-database-is-slow-caa",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/rethinking-kv-caching-for-production-e3a",
           "date": "Thu, 26 Nov 2026 20:28:40 GMT",
           "note": "+ Thanksgiving sale for lifetime accounts (4 days left)!"
-        },
-        {
-          "title": "16 Policy Optimization Methods for LLM Training",
-          "link": "https://blog.dailydoseofds.com/p/16-policy-optimization-methods-for-8e6",
-          "date": "Thu, 26 Nov 2026 00:13:03 GMT",
-          "note": "...plus an open-source engine that streams 180B-class models from an SSD."
         }
       ]
     },
@@ -147,6 +147,18 @@
       ],
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
+        {
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "date": "Fri, 04 Dec 2026 15:30:06 GMT",
+          "note": ""
+        },
+        {
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "link": "https://huggingface.co/blog/qwen4",
+          "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
         {
           "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
           "link": "https://huggingface.co/blog/allenai/molmo3",
@@ -181,18 +193,6 @@
           "title": "State of Open Source on Hugging Face: Fall 2026",
           "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
           "date": "Mon, 30 Nov 2026 22:15:02 GMT",
-          "note": ""
-        },
-        {
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "date": "Mon, 30 Nov 2026 15:10:01 GMT",
-          "note": ""
-        },
-        {
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "link": "https://huggingface.co/blog/nvidia/autofa",
-          "date": "Mon, 30 Nov 2026 13:56:10 GMT",
           "note": ""
         }
       ]
