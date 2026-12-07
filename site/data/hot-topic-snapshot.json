@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T07:55:31.147997+00:00",
+    "generated_at": "2026-12-07T08:42:12.778224+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月4号 16:13AI 日报AI日报：MiniMax 发布 M4模型；千问开源Qwen4-35B-A3B；谷歌推 AI 创作工具 Pillowfort查看日报",
-        "link": "https://www.aibase.com/daily/32718"
+        "title": "2026年12月7号 15:58AI 日报AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers查看日报",
+        "link": "https://www.aibase.com/daily/32743"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：MiniMax 发布 M4模型；千问开源Qwen4-35B-A3B；谷歌推 AI 创作工具 Pillowfort",
-          "link": "https://www.aibase.com/news/32718",
-          "date": "2026年12月4号 16:13",
+          "title": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+          "link": "https://www.aibase.com/news/32743",
+          "date": "2026年12月7号 15:58",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "火山引擎声明Seedance API无授权代理，非官方接口诈骗涉700余万元",
-          "link": "https://www.aibase.com/news/32713",
-          "date": "2026年12月4号 16:13",
+          "title": "微信 11 月更新 10 项功能，视频号内测“AI 文转视频”",
+          "link": "https://www.aibase.com/news/32741",
+          "date": "2026年12月7号 15:58",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "link": "https://www.aibase.com/news/32712",
-          "date": "2026年12月4号 16:13",
+          "title": "全新小米 AI 眼镜 Pro 定档 12 月 10 日，影像大底与 4K 录制迎全面升级",
+          "link": "https://www.aibase.com/news/32737",
+          "date": "2026年12月7号 15:58",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
-          "link": "https://www.aibase.com/news/32711",
-          "date": "2026年12月4号 16:13",
+          "title": "谷歌 DeepMind 开源 Formal Papers，AI 验证 500 年数学论文揪出 1109 篇偏差",
+          "link": "https://www.aibase.com/news/32736",
+          "date": "2026年12月7号 15:58",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
-          "link": "https://www.aibase.com/news/32710",
-          "date": "2026年12月4号 16:13",
+          "title": "不应单方面叫停!Anthropic CEO 提出全球暂停 AI 发展设想",
+          "link": "https://www.aibase.com/news/32735",
+          "date": "2026年12月7号 15:58",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-          "link": "https://www.aibase.com/news/32709",
-          "date": "2026年12月4号 16:13",
+          "title": "剪映插件上线豆包工作一周，使用次数破千万",
+          "link": "https://www.aibase.com/news/32734",
+          "date": "2026年12月7号 15:58",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
-          "link": "https://www.aibase.com/news/32702",
-          "date": "2026年12月4号 16:13",
+          "title": "苹果内部讨论 AI 智能体版 App Store，或实现应用与 Agent 同步安装",
+          "link": "https://www.aibase.com/news/32728",
+          "date": "2026年12月7号 15:58",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
-          "link": "https://www.aibase.com/news/32701",
-          "date": "2026年12月4号 16:13",
+          "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+          "link": "https://www.aibase.com/news/32726",
+          "date": "2026年12月7号 15:58",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "Anatomy of an AI Software Factory",
+          "link": "https://blog.dailydoseofds.com/p/anatomy-of-an-ai-software-factory",
+          "date": "Sun, 06 Dec 2026 22:45:26 GMT",
+          "note": "...explained visually (how top engineers ship thousands of PRs a month with coding agents)."
+        },
         {
           "title": "What happens when an LLM server runs out of KV cache memory?",
           "link": "https://blog.dailydoseofds.com/p/what-happens-when-an-llm-server-runs",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/test-agents-using-agents-528",
           "date": "Fri, 27 Nov 2026 22:07:18 GMT",
           "note": "...explained with code."
-        },
-        {
-          "title": "Rethinking KV Caching for Production LLM Inference",
-          "link": "https://blog.dailydoseofds.com/p/rethinking-kv-caching-for-production-e3a",
-          "date": "Thu, 26 Nov 2026 20:28:40 GMT",
-          "note": "+ Thanksgiving sale for lifetime accounts (4 days left)!"
         }
       ]
     },
