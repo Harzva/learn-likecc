@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T08:42:12.778224+00:00",
+    "generated_at": "2026-12-08T11:04:39.418074+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月7号 15:58AI 日报AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers查看日报",
-        "link": "https://www.aibase.com/daily/32743"
+        "title": "2026年12月8号 16:00AI 日报AI日报：阿里推新模型 HappyWan；Kimi Code 桌面版上线内置浏览器；扣子更名并入TRAE生态查看日报",
+        "link": "https://www.aibase.com/daily/32774"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
-          "link": "https://www.aibase.com/news/32743",
-          "date": "2026年12月7号 15:58",
+          "title": "AI日报：阿里推新模型 HappyWan；Kimi Code 桌面版上线内置浏览器；扣子更名并入TRAE生态",
+          "link": "https://www.aibase.com/news/32774",
+          "date": "2026年12月8号 16:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "微信 11 月更新 10 项功能，视频号内测“AI 文转视频”",
-          "link": "https://www.aibase.com/news/32741",
-          "date": "2026年12月7号 15:58",
+          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+          "link": "https://www.aibase.com/news/32773",
+          "date": "2026年12月8号 16:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "全新小米 AI 眼镜 Pro 定档 12 月 10 日，影像大底与 4K 录制迎全面升级",
-          "link": "https://www.aibase.com/news/32737",
-          "date": "2026年12月7号 15:58",
+          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+          "link": "https://www.aibase.com/news/32772",
+          "date": "2026年12月8号 16:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌 DeepMind 开源 Formal Papers，AI 验证 500 年数学论文揪出 1109 篇偏差",
-          "link": "https://www.aibase.com/news/32736",
-          "date": "2026年12月7号 15:58",
+          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+          "link": "https://www.aibase.com/news/32770",
+          "date": "2026年12月8号 16:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "不应单方面叫停!Anthropic CEO 提出全球暂停 AI 发展设想",
-          "link": "https://www.aibase.com/news/32735",
-          "date": "2026年12月7号 15:58",
+          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+          "link": "https://www.aibase.com/news/32766",
+          "date": "2026年12月8号 16:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "剪映插件上线豆包工作一周，使用次数破千万",
-          "link": "https://www.aibase.com/news/32734",
-          "date": "2026年12月7号 15:58",
+          "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+          "link": "https://www.aibase.com/news/32764",
+          "date": "2026年12月8号 16:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "苹果内部讨论 AI 智能体版 App Store，或实现应用与 Agent 同步安装",
-          "link": "https://www.aibase.com/news/32728",
-          "date": "2026年12月7号 15:58",
+          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+          "link": "https://www.aibase.com/news/32760",
+          "date": "2026年12月8号 16:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
-          "link": "https://www.aibase.com/news/32726",
-          "date": "2026年12月7号 15:58",
+          "title": "豆包App接入演唱会购票: 查场次、选票价、对话内下单",
+          "link": "https://www.aibase.com/news/32757",
+          "date": "2026年12月8号 16:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "How Constrained Decoding Works",
+          "link": "https://blog.dailydoseofds.com/p/how-constrained-decoding-works",
+          "date": "Mon, 07 Dec 2026 22:59:01 GMT",
+          "note": "How an inference engine makes an LLM follow your schema."
+        },
         {
           "title": "Anatomy of an AI Software Factory",
           "link": "https://blog.dailydoseofds.com/p/anatomy-of-an-ai-software-factory",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/rag-vs-memo-rag-clearly-explained",
           "date": "Sun, 29 Nov 2026 22:20:10 GMT",
           "note": "...explained visually (brilliant new research from MIT)."
-        },
-        {
-          "title": "Test Agents Using Agents",
-          "link": "https://blog.dailydoseofds.com/p/test-agents-using-agents-528",
-          "date": "Fri, 27 Nov 2026 22:07:18 GMT",
-          "note": "...explained with code."
         }
       ]
     },
@@ -147,6 +147,18 @@
       ],
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
+        {
+          "title": "Post-quantum SSH on the Hub",
+          "link": "https://huggingface.co/blog/ssh-post-quantum",
+          "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
+          "title": "Harness Adapters for All, Now!",
+          "link": "https://huggingface.co/blog/harness-adapters-for-all",
+          "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
         {
           "title": "Ash: a leading Physical AI model built for the edge",
           "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -181,18 +193,6 @@
           "title": "Voice Code Bench joins the Open ASR Leaderboard",
           "link": "https://huggingface.co/blog/voice-code-bench",
           "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-          "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "date": "Tue, 01 Dec 2026 15:50:26 GMT",
-          "note": ""
-        },
-        {
-          "title": "State of Open Source on Hugging Face: Fall 2026",
-          "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-          "date": "Mon, 30 Nov 2026 22:15:02 GMT",
           "note": ""
         }
       ]
