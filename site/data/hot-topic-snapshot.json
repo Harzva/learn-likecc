@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T11:04:39.418074+00:00",
+    "generated_at": "2026-12-09T11:47:18.529813+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月8号 16:00AI 日报AI日报：阿里推新模型 HappyWan；Kimi Code 桌面版上线内置浏览器；扣子更名并入TRAE生态查看日报",
-        "link": "https://www.aibase.com/daily/32774"
+        "title": "2026年12月9号 16:11AI 日报AI日报：谷歌发布图像模型 Nano Banana3；昆仑万维发布全音频一体化模型SkyAudio；苹果推 FastFrames 实时视频模型查看日报",
+        "link": "https://www.aibase.com/daily/32804"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：阿里推新模型 HappyWan；Kimi Code 桌面版上线内置浏览器；扣子更名并入TRAE生态",
-          "link": "https://www.aibase.com/news/32774",
-          "date": "2026年12月8号 16:00",
+          "title": "AI日报：谷歌发布图像模型 Nano Banana3；昆仑万维发布全音频一体化模型SkyAudio；苹果推 FastFrames 实时视频模型",
+          "link": "https://www.aibase.com/news/32804",
+          "date": "2026年12月9号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "link": "https://www.aibase.com/news/32773",
-          "date": "2026年12月8号 16:00",
+          "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
+          "link": "https://www.aibase.com/news/32801",
+          "date": "2026年12月9号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "link": "https://www.aibase.com/news/32772",
-          "date": "2026年12月8号 16:00",
+          "title": "​谷歌发布 Nano Banana 3 图像模型，单图质感微逊却迈入“图层时代”，主打指哪改哪",
+          "link": "https://www.aibase.com/news/32800",
+          "date": "2026年12月9号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-          "link": "https://www.aibase.com/news/32770",
-          "date": "2026年12月8号 16:00",
+          "title": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言",
+          "link": "https://www.aibase.com/news/32789",
+          "date": "2026年12月9号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-          "link": "https://www.aibase.com/news/32766",
-          "date": "2026年12月8号 16:00",
+          "title": "谷歌发布图像模型 Nano Banana3，支持图层拆解与分层 SVG 导出",
+          "link": "https://www.aibase.com/news/32786",
+          "date": "2026年12月9号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
-          "link": "https://www.aibase.com/news/32764",
-          "date": "2026年12月8号 16:00",
+          "title": "苹果推 FastFrames 实时视频模型，按键交互延迟压至 52 毫秒",
+          "link": "https://www.aibase.com/news/32785",
+          "date": "2026年12月9号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-          "link": "https://www.aibase.com/news/32760",
-          "date": "2026年12月8号 16:00",
+          "title": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
+          "link": "https://www.aibase.com/news/32783",
+          "date": "2026年12月9号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "豆包App接入演唱会购票: 查场次、选票价、对话内下单",
-          "link": "https://www.aibase.com/news/32757",
-          "date": "2026年12月8号 16:00",
+          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+          "link": "https://www.aibase.com/news/32782",
+          "date": "2026年12月9号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "Your Agents Need a Discord, Not a Terminal",
+          "link": "https://blog.dailydoseofds.com/p/your-agents-need-a-discord-not-a",
+          "date": "Tue, 08 Dec 2026 19:41:16 GMT",
+          "note": "...explained visually (everything you need to understand about bringing your team's agents into one conversation, while the decisions stay with people)."
+        },
         {
           "title": "How Constrained Decoding Works",
           "link": "https://blog.dailydoseofds.com/p/how-constrained-decoding-works",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/last-chance-only-9-hours-left",
           "date": "Mon, 30 Nov 2026 17:00:48 GMT",
           "note": "Last chance to unlock lifetime access before 50% price increase."
-        },
-        {
-          "title": "RAG vs. MeMo RAG, clearly explained!",
-          "link": "https://blog.dailydoseofds.com/p/rag-vs-memo-rag-clearly-explained",
-          "date": "Sun, 29 Nov 2026 22:20:10 GMT",
-          "note": "...explained visually (brilliant new research from MIT)."
         }
       ]
     },
@@ -147,6 +147,12 @@
       ],
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
+        {
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "link": "https://huggingface.co/blog/allenai/specter3",
+          "date": "Tue, 08 Dec 2026 20:06:21 GMT",
+          "note": ""
+        },
         {
           "title": "Post-quantum SSH on the Hub",
           "link": "https://huggingface.co/blog/ssh-post-quantum",
@@ -169,12 +175,6 @@
           "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
           "link": "https://huggingface.co/blog/qwen4",
           "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "link": "https://huggingface.co/blog/allenai/molmo3",
-          "date": "Thu, 03 Dec 2026 15:55:32 GMT",
           "note": ""
         },
         {
