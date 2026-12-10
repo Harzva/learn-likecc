@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T11:47:18.529813+00:00",
+    "generated_at": "2026-12-10T14:40:00.558520+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月9号 16:11AI 日报AI日报：谷歌发布图像模型 Nano Banana3；昆仑万维发布全音频一体化模型SkyAudio；苹果推 FastFrames 实时视频模型查看日报",
-        "link": "https://www.aibase.com/daily/32804"
+        "title": "2026年12月10号 16:15AI 日报AI日报：Anthropic 推探索页面；抖音重拳打击AI换脸带货；Midjourney V9支持边打字边出图查看日报",
+        "link": "https://www.aibase.com/daily/32830"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：谷歌发布图像模型 Nano Banana3；昆仑万维发布全音频一体化模型SkyAudio；苹果推 FastFrames 实时视频模型",
-          "link": "https://www.aibase.com/news/32804",
-          "date": "2026年12月9号 16:11",
+          "title": "AI日报：Anthropic 推探索页面；抖音重拳打击AI换脸带货；Midjourney V9支持边打字边出图",
+          "link": "https://www.aibase.com/news/32830",
+          "date": "2026年12月10号 16:15",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
-          "link": "https://www.aibase.com/news/32801",
-          "date": "2026年12月9号 16:11",
+          "title": "谷歌 AI Ultra 开放 OpenClaw 等接入试点，四款模型可用且不占原额度",
+          "link": "https://www.aibase.com/news/32827",
+          "date": "2026年12月10号 16:15",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "​谷歌发布 Nano Banana 3 图像模型，单图质感微逊却迈入“图层时代”，主打指哪改哪",
-          "link": "https://www.aibase.com/news/32800",
-          "date": "2026年12月9号 16:11",
+          "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+          "link": "https://www.aibase.com/news/32824",
+          "date": "2026年12月10号 16:15",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言",
-          "link": "https://www.aibase.com/news/32789",
-          "date": "2026年12月9号 16:11",
+          "title": "重拳打击AI换脸带货，抖音公开2026年反仿冒侵权治理成绩单",
+          "link": "https://www.aibase.com/news/32823",
+          "date": "2026年12月10号 16:15",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌发布图像模型 Nano Banana3，支持图层拆解与分层 SVG 导出",
-          "link": "https://www.aibase.com/news/32786",
-          "date": "2026年12月9号 16:11",
+          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+          "link": "https://www.aibase.com/news/32822",
+          "date": "2026年12月10号 16:15",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "苹果推 FastFrames 实时视频模型，按键交互延迟压至 52 毫秒",
-          "link": "https://www.aibase.com/news/32785",
-          "date": "2026年12月9号 16:11",
+          "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+          "link": "https://www.aibase.com/news/32819",
+          "date": "2026年12月10号 16:15",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
-          "link": "https://www.aibase.com/news/32783",
-          "date": "2026年12月9号 16:11",
+          "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+          "link": "https://www.aibase.com/news/32812",
+          "date": "2026年12月10号 16:15",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
-          "link": "https://www.aibase.com/news/32782",
-          "date": "2026年12月9号 16:11",
+          "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
+          "link": "https://www.aibase.com/news/32810",
+          "date": "2026年12月10号 16:15",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "How HNSW Works, Clearly Explained",
+          "link": "https://blog.dailydoseofds.com/p/how-hnsw-works-clearly-explained",
+          "date": "Wed, 09 Dec 2026 23:46:37 GMT",
+          "note": "...explained visually (a popular LLM interview question, plus what changes when HNSW runs in production)."
+        },
         {
           "title": "Your Agents Need a Discord, Not a Terminal",
           "link": "https://blog.dailydoseofds.com/p/your-agents-need-a-discord-not-a",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/how-to-actually-read-an-llms-name",
           "date": "Tue, 01 Dec 2026 23:47:20 GMT",
           "note": "...explained visually (a practical guide to picking the right GGUF download)."
-        },
-        {
-          "title": "[LAST CHANCE] Only 9 hours left...",
-          "link": "https://blog.dailydoseofds.com/p/last-chance-only-9-hours-left",
-          "date": "Mon, 30 Nov 2026 17:00:48 GMT",
-          "note": "Last chance to unlock lifetime access before 50% price increase."
         }
       ]
     },
@@ -148,6 +148,36 @@
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
         {
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "date": "Thu, 10 Dec 2026 09:18:08 GMT",
+          "note": ""
+        },
+        {
+          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "date": "Wed, 09 Dec 2026 19:14:53 GMT",
+          "note": ""
+        },
+        {
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "date": "Wed, 09 Dec 2026 17:04:49 GMT",
+          "note": ""
+        },
+        {
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "link": "https://huggingface.co/blog/recall-eval",
+          "date": "Wed, 09 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
           "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
           "link": "https://huggingface.co/blog/allenai/specter3",
           "date": "Tue, 08 Dec 2026 20:06:21 GMT",
@@ -163,36 +193,6 @@
           "title": "Harness Adapters for All, Now!",
           "link": "https://huggingface.co/blog/harness-adapters-for-all",
           "date": "Mon, 07 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "date": "Fri, 04 Dec 2026 15:30:06 GMT",
-          "note": ""
-        },
-        {
-          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "link": "https://huggingface.co/blog/qwen4",
-          "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "date": "Thu, 03 Dec 2026 05:01:31 GMT",
-          "note": ""
-        },
-        {
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "date": "Wed, 02 Dec 2026 15:06:47 GMT",
-          "note": ""
-        },
-        {
-          "title": "Voice Code Bench joins the Open ASR Leaderboard",
-          "link": "https://huggingface.co/blog/voice-code-bench",
-          "date": "Wed, 02 Dec 2026 00:00:00 GMT",
           "note": ""
         }
       ]
