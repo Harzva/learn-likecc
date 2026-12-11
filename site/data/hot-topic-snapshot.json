@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T14:40:00.558520+00:00",
+    "generated_at": "2026-12-11T15:29:53.629636+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月10号 16:15AI 日报AI日报：Anthropic 推探索页面；抖音重拳打击AI换脸带货；Midjourney V9支持边打字边出图查看日报",
-        "link": "https://www.aibase.com/daily/32830"
+        "title": "2026年12月11号 16:04AI 日报AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件查看日报",
+        "link": "https://www.aibase.com/daily/32858"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：Anthropic 推探索页面；抖音重拳打击AI换脸带货；Midjourney V9支持边打字边出图",
-          "link": "https://www.aibase.com/news/32830",
-          "date": "2026年12月10号 16:15",
+          "title": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件",
+          "link": "https://www.aibase.com/news/32858",
+          "date": "2026年12月11号 16:04",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌 AI Ultra 开放 OpenClaw 等接入试点，四款模型可用且不占原额度",
-          "link": "https://www.aibase.com/news/32827",
-          "date": "2026年12月10号 16:15",
+          "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
+          "link": "https://www.aibase.com/news/32851",
+          "date": "2026年12月11号 16:04",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
-          "link": "https://www.aibase.com/news/32824",
-          "date": "2026年12月10号 16:15",
+          "title": "“千问大小姐”上线APP，千问回应:暂无豆姐、大肥鱼入驻的计划",
+          "link": "https://www.aibase.com/news/32848",
+          "date": "2026年12月11号 16:04",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "重拳打击AI换脸带货，抖音公开2026年反仿冒侵权治理成绩单",
-          "link": "https://www.aibase.com/news/32823",
-          "date": "2026年12月10号 16:15",
+          "title": "全天候主动干活？Anthropic 推出工作智能体 Claude Duet",
+          "link": "https://www.aibase.com/news/32845",
+          "date": "2026年12月11号 16:04",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-          "link": "https://www.aibase.com/news/32822",
-          "date": "2026年12月10号 16:15",
+          "title": "大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力",
+          "link": "https://www.aibase.com/news/32844",
+          "date": "2026年12月11号 16:04",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
-          "link": "https://www.aibase.com/news/32819",
-          "date": "2026年12月10号 16:15",
+          "title": "最高年薪 32.5 万美元！OpenAI 扩充 IPO 团队冲刺上市",
+          "link": "https://www.aibase.com/news/32840",
+          "date": "2026年12月11号 16:04",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
-          "link": "https://www.aibase.com/news/32812",
-          "date": "2026年12月10号 16:15",
+          "title": "一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1",
+          "link": "https://www.aibase.com/news/32839",
+          "date": "2026年12月11号 16:04",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-          "link": "https://www.aibase.com/news/32810",
-          "date": "2026年12月10号 16:15",
+          "title": "火山引擎上线知识视频Agent：生成成本低至0.5元/分钟",
+          "link": "https://www.aibase.com/news/32838",
+          "date": "2026年12月11号 16:04",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "The life of one request inside vLLM",
+          "link": "https://blog.dailydoseofds.com/p/the-life-of-one-request-inside-vllm",
+          "date": "Thu, 10 Dec 2026 21:32:48 GMT",
+          "note": "..explained with production tips."
+        },
         {
           "title": "How HNSW Works, Clearly Explained",
           "link": "https://blog.dailydoseofds.com/p/how-hnsw-works-clearly-explained",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897",
           "date": "Thu, 03 Dec 2026 00:03:20 GMT",
           "note": "Full RL pipeline, explained with hands-on code."
-        },
-        {
-          "title": "How to actually read an LLM’s name",
-          "link": "https://blog.dailydoseofds.com/p/how-to-actually-read-an-llms-name",
-          "date": "Tue, 01 Dec 2026 23:47:20 GMT",
-          "note": "...explained visually (a practical guide to picking the right GGUF download)."
         }
       ]
     },
@@ -148,51 +148,51 @@
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
         {
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "link": "https://huggingface.co/blog/training-swarms-part-2",
+          "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "link": "https://huggingface.co/blog/hf-s3ream",
+          "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
+          "title": "The Open Data Behind Nemotron Models",
+          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "date": "Thu, 10 Dec 2026 19:15:09 GMT",
+          "note": ""
+        },
+        {
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "date": "Thu, 10 Dec 2026 15:05:52 GMT",
+          "note": ""
+        },
+        {
           "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
           "link": "https://huggingface.co/blog/qvac/transcribepsy2",
           "date": "Thu, 10 Dec 2026 09:18:08 GMT",
           "note": ""
         },
         {
-          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "title": "Phonon TTS now speaks 15 languages",
+          "link": "https://huggingface.co/blog/phonon-15-languages",
           "date": "Thu, 10 Dec 2026 00:00:00 GMT",
           "note": ""
         },
         {
-          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "date": "Wed, 09 Dec 2026 19:14:53 GMT",
+          "title": "Accelerating Color’s beta development with open models",
+          "link": "https://huggingface.co/blog/color-speech",
+          "date": "Thu, 10 Dec 2026 00:00:00 GMT",
           "note": ""
         },
         {
-          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-          "date": "Wed, 09 Dec 2026 17:04:49 GMT",
-          "note": ""
-        },
-        {
-          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "link": "https://huggingface.co/blog/recall-eval",
-          "date": "Wed, 09 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "link": "https://huggingface.co/blog/allenai/specter3",
-          "date": "Tue, 08 Dec 2026 20:06:21 GMT",
-          "note": ""
-        },
-        {
-          "title": "Post-quantum SSH on the Hub",
-          "link": "https://huggingface.co/blog/ssh-post-quantum",
-          "date": "Tue, 08 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Harness Adapters for All, Now!",
-          "link": "https://huggingface.co/blog/harness-adapters-for-all",
-          "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "date": "Thu, 10 Dec 2026 00:00:00 GMT",
           "note": ""
         }
       ]
