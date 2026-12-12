@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T15:29:53.629636+00:00",
+    "generated_at": "2026-12-12T14:57:24.051743+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -85,6 +85,12 @@
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
         {
+          "title": "4 Stages of Training LLMs from Scratch",
+          "link": "https://blog.dailydoseofds.com/p/4-stages-of-training-llms-from-scratch-f5e",
+          "date": "Fri, 11 Dec 2026 23:30:11 GMT",
+          "note": "...explained with visuals."
+        },
+        {
           "title": "The life of one request inside vLLM",
           "link": "https://blog.dailydoseofds.com/p/the-life-of-one-request-inside-vllm",
           "date": "Thu, 10 Dec 2026 21:32:48 GMT",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/why-your-graph-database-is-slow-caa",
           "date": "Thu, 03 Dec 2026 22:25:55 GMT",
           "note": "...and how linear algebra fixes it (explained with code)!"
-        },
-        {
-          "title": "Training an LLM to Generate Reliable Structured Output",
-          "link": "https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897",
-          "date": "Thu, 03 Dec 2026 00:03:20 GMT",
-          "note": "Full RL pipeline, explained with hands-on code."
         }
       ]
     },
