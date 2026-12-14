@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T13:41:05.024757+00:00",
+    "generated_at": "2026-12-14T14:38:05.114357+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月11号 16:04AI 日报AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件查看日报",
-        "link": "https://www.aibase.com/daily/32858"
+        "title": "2026年12月14号 16:11AI 日报AI日报：OpenAI 推出 GPT-6.3 Astra；Kimi 拟推首款 Flash 模型；火山引擎Seedance新版本将于本周亮相查看日报",
+        "link": "https://www.aibase.com/daily/32884"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件",
-          "link": "https://www.aibase.com/news/32858",
-          "date": "2026年12月11号 16:04",
+          "title": "AI日报：OpenAI 推出 GPT-6.3 Astra；Kimi 拟推首款 Flash 模型；火山引擎Seedance新版本将于本周亮相",
+          "link": "https://www.aibase.com/news/32884",
+          "date": "2026年12月14号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-          "link": "https://www.aibase.com/news/32851",
-          "date": "2026年12月11号 16:04",
+          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "link": "https://www.aibase.com/news/32881",
+          "date": "2026年12月14号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "“千问大小姐”上线APP，千问回应:暂无豆姐、大肥鱼入驻的计划",
-          "link": "https://www.aibase.com/news/32848",
-          "date": "2026年12月11号 16:04",
+          "title": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
+          "link": "https://www.aibase.com/news/32879",
+          "date": "2026年12月14号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "全天候主动干活？Anthropic 推出工作智能体 Claude Duet",
-          "link": "https://www.aibase.com/news/32845",
-          "date": "2026年12月11号 16:04",
+          "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "link": "https://www.aibase.com/news/32876",
+          "date": "2026年12月14号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力",
-          "link": "https://www.aibase.com/news/32844",
-          "date": "2026年12月11号 16:04",
+          "title": "豆包手机助手12月14日下线系统级智能体服务，涉及两款努比亚机型",
+          "link": "https://www.aibase.com/news/32875",
+          "date": "2026年12月14号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "最高年薪 32.5 万美元！OpenAI 扩充 IPO 团队冲刺上市",
-          "link": "https://www.aibase.com/news/32840",
-          "date": "2026年12月11号 16:04",
+          "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+          "link": "https://www.aibase.com/news/32874",
+          "date": "2026年12月14号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1",
-          "link": "https://www.aibase.com/news/32839",
-          "date": "2026年12月11号 16:04",
+          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "link": "https://www.aibase.com/news/32872",
+          "date": "2026年12月14号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "火山引擎上线知识视频Agent：生成成本低至0.5元/分钟",
-          "link": "https://www.aibase.com/news/32838",
-          "date": "2026年12月11号 16:04",
+          "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
+          "link": "https://www.aibase.com/news/32863",
+          "date": "2026年12月14号 16:11",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
