@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T14:38:05.114357+00:00",
+    "generated_at": "2026-12-15T19:42:59.165075+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月14号 16:11AI 日报AI日报：OpenAI 推出 GPT-6.3 Astra；Kimi 拟推首款 Flash 模型；火山引擎Seedance新版本将于本周亮相查看日报",
-        "link": "https://www.aibase.com/daily/32884"
+        "title": "2026年12月15号 16:38AI 日报AI日报：可灵开放视频模型 Kling 4.5 Preview；腾讯混元发布 Hy ASR 3.0；爱诗科技发布 PixVerse V7查看日报",
+        "link": "https://www.aibase.com/daily/32911"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：OpenAI 推出 GPT-6.3 Astra；Kimi 拟推首款 Flash 模型；火山引擎Seedance新版本将于本周亮相",
-          "link": "https://www.aibase.com/news/32884",
-          "date": "2026年12月14号 16:11",
+          "title": "AI日报：可灵开放视频模型 Kling 4.5 Preview；腾讯混元发布 Hy ASR 3.0；爱诗科技发布 PixVerse V7",
+          "link": "https://www.aibase.com/news/32911",
+          "date": "2026年12月15号 16:38",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-          "link": "https://www.aibase.com/news/32881",
-          "date": "2026年12月14号 16:11",
+          "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+          "link": "https://www.aibase.com/news/32912",
+          "date": "2026年12月15号 16:38",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
-          "link": "https://www.aibase.com/news/32879",
-          "date": "2026年12月14号 16:11",
+          "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
+          "link": "https://www.aibase.com/news/32909",
+          "date": "2026年12月15号 16:38",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-          "link": "https://www.aibase.com/news/32876",
-          "date": "2026年12月14号 16:11",
+          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "link": "https://www.aibase.com/news/32907",
+          "date": "2026年12月15号 16:38",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "豆包手机助手12月14日下线系统级智能体服务，涉及两款努比亚机型",
-          "link": "https://www.aibase.com/news/32875",
-          "date": "2026年12月14号 16:11",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "link": "https://www.aibase.com/news/32906",
+          "date": "2026年12月15号 16:38",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-          "link": "https://www.aibase.com/news/32874",
-          "date": "2026年12月14号 16:11",
+          "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "link": "https://www.aibase.com/news/32905",
+          "date": "2026年12月15号 16:38",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-          "link": "https://www.aibase.com/news/32872",
-          "date": "2026年12月14号 16:11",
+          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "link": "https://www.aibase.com/news/32904",
+          "date": "2026年12月15号 16:38",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-          "link": "https://www.aibase.com/news/32863",
-          "date": "2026年12月14号 16:11",
+          "title": "爱诗科技发布 PixVerse V7：支持 60 秒连续音视频与百毫秒级编排",
+          "link": "https://www.aibase.com/news/32899",
+          "date": "2026年12月15号 16:38",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "Agent Loop vs. Harness vs. Factory",
+          "link": "https://blog.dailydoseofds.com/p/agent-loop-vs-harness-vs-factory",
+          "date": "Mon, 14 Dec 2026 22:48:12 GMT",
+          "note": "...and what each layer does for a coding agent."
+        },
         {
           "title": "4 Stages of Training LLMs from Scratch",
           "link": "https://blog.dailydoseofds.com/p/4-stages-of-training-llms-from-scratch-f5e",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/what-happens-when-an-llm-server-runs",
           "date": "Sat, 05 Dec 2026 00:26:20 GMT",
           "note": "A popular LLM interview question."
-        },
-        {
-          "title": "Why Your Graph Database Is Slow",
-          "link": "https://blog.dailydoseofds.com/p/why-your-graph-database-is-slow-caa",
-          "date": "Thu, 03 Dec 2026 22:25:55 GMT",
-          "note": "...and how linear algebra fixes it (explained with code)!"
         }
       ]
     },
@@ -148,6 +148,36 @@
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
         {
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "date": "Tue, 15 Dec 2026 18:00:53 GMT",
+          "note": ""
+        },
+        {
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "date": "Tue, 15 Dec 2026 15:47:52 GMT",
+          "note": ""
+        },
+        {
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "date": "Tue, 15 Dec 2026 15:13:08 GMT",
+          "note": ""
+        },
+        {
+          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "link": "https://huggingface.co/blog/diffusersjs",
+          "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "link": "https://huggingface.co/blog/phonon-small",
+          "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
           "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "link": "https://huggingface.co/blog/training-swarms-part-2",
           "date": "Fri, 11 Dec 2026 00:00:00 GMT",
@@ -160,39 +190,9 @@
           "note": ""
         },
         {
-          "title": "The Open Data Behind Nemotron Models",
-          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "date": "Thu, 10 Dec 2026 19:15:09 GMT",
-          "note": ""
-        },
-        {
           "title": "Training the next Olmo with Google Cloud TPUs",
           "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
           "date": "Thu, 10 Dec 2026 15:05:52 GMT",
-          "note": ""
-        },
-        {
-          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "date": "Thu, 10 Dec 2026 09:18:08 GMT",
-          "note": ""
-        },
-        {
-          "title": "Phonon TTS now speaks 15 languages",
-          "link": "https://huggingface.co/blog/phonon-15-languages",
-          "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Accelerating Color’s beta development with open models",
-          "link": "https://huggingface.co/blog/color-speech",
-          "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-          "date": "Thu, 10 Dec 2026 00:00:00 GMT",
           "note": ""
         }
       ]
