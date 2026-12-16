@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T19:42:59.165075+00:00",
+    "generated_at": "2026-12-16T11:50:08.661078+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月15号 16:38AI 日报AI日报：可灵开放视频模型 Kling 4.5 Preview；腾讯混元发布 Hy ASR 3.0；爱诗科技发布 PixVerse V7查看日报",
-        "link": "https://www.aibase.com/daily/32911"
+        "title": "2026年12月16号 16:08AI 日报AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4查看日报",
+        "link": "https://www.aibase.com/daily/32938"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：可灵开放视频模型 Kling 4.5 Preview；腾讯混元发布 Hy ASR 3.0；爱诗科技发布 PixVerse V7",
-          "link": "https://www.aibase.com/news/32911",
-          "date": "2026年12月15号 16:38",
+          "title": "AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4",
+          "link": "https://www.aibase.com/news/32938",
+          "date": "2026年12月16号 16:08",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
-          "link": "https://www.aibase.com/news/32912",
-          "date": "2026年12月15号 16:38",
+          "title": "谷歌DeepMind发布音乐模型Lyria4，支持生成5分钟歌曲及分轨编辑",
+          "link": "https://www.aibase.com/news/32936",
+          "date": "2026年12月16号 16:08",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "link": "https://www.aibase.com/news/32909",
-          "date": "2026年12月15号 16:38",
+          "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+          "link": "https://www.aibase.com/news/32934",
+          "date": "2026年12月16号 16:08",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
-          "link": "https://www.aibase.com/news/32907",
-          "date": "2026年12月15号 16:38",
+          "title": "自研推理芯片亮出 17 倍能效，OpenAI 正面硬刚英伟达",
+          "link": "https://www.aibase.com/news/32930",
+          "date": "2026年12月16号 16:08",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
-          "link": "https://www.aibase.com/news/32906",
-          "date": "2026年12月15号 16:38",
+          "title": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
+          "link": "https://www.aibase.com/news/32928",
+          "date": "2026年12月16号 16:08",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
-          "link": "https://www.aibase.com/news/32905",
-          "date": "2026年12月15号 16:38",
+          "title": "百度文心智能体平台宣布12月31日停止运营，相关服务将全面下线",
+          "link": "https://www.aibase.com/news/32927",
+          "date": "2026年12月16号 16:08",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-          "link": "https://www.aibase.com/news/32904",
-          "date": "2026年12月15号 16:38",
+          "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+          "link": "https://www.aibase.com/news/32925",
+          "date": "2026年12月16号 16:08",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "爱诗科技发布 PixVerse V7：支持 60 秒连续音视频与百毫秒级编排",
-          "link": "https://www.aibase.com/news/32899",
-          "date": "2026年12月15号 16:38",
+          "title": "端到端延迟低至 120 毫秒，谷歌发布 Gemini Decision 2 前沿决策模型",
+          "link": "https://www.aibase.com/news/32918",
+          "date": "2026年12月16号 16:08",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "The Next Chapter of Agent Memory!",
+          "link": "https://blog.dailydoseofds.com/p/the-next-chapter-of-agent-memory",
+          "date": "Tue, 15 Dec 2026 21:59:43 GMT",
+          "note": "78.5% fewer input tokens with Redis Iris."
+        },
         {
           "title": "Agent Loop vs. Harness vs. Factory",
           "link": "https://blog.dailydoseofds.com/p/agent-loop-vs-harness-vs-factory",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/anatomy-of-an-ai-software-factory",
           "date": "Sun, 06 Dec 2026 22:45:26 GMT",
           "note": "...explained visually (how top engineers ship thousands of PRs a month with coding agents)."
-        },
-        {
-          "title": "What happens when an LLM server runs out of KV cache memory?",
-          "link": "https://blog.dailydoseofds.com/p/what-happens-when-an-llm-server-runs",
-          "date": "Sat, 05 Dec 2026 00:26:20 GMT",
-          "note": "A popular LLM interview question."
         }
       ]
     },
