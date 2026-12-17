@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T11:50:08.661078+00:00",
+    "generated_at": "2026-12-17T06:17:35.012130+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -85,6 +85,12 @@
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
         {
+          "title": "How Production LLMs Reason Better At Inference Time",
+          "link": "https://blog.dailydoseofds.com/p/how-production-llms-reason-better-729",
+          "date": "Wed, 16 Dec 2026 23:20:02 GMT",
+          "note": "8 techniques, explained visually."
+        },
+        {
           "title": "The Next Chapter of Agent Memory!",
           "link": "https://blog.dailydoseofds.com/p/the-next-chapter-of-agent-memory",
           "date": "Tue, 15 Dec 2026 21:59:43 GMT",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/how-constrained-decoding-works",
           "date": "Mon, 07 Dec 2026 22:59:01 GMT",
           "note": "How an inference engine makes an LLM follow your schema."
-        },
-        {
-          "title": "Anatomy of an AI Software Factory",
-          "link": "https://blog.dailydoseofds.com/p/anatomy-of-an-ai-software-factory",
-          "date": "Sun, 06 Dec 2026 22:45:26 GMT",
-          "note": "...explained visually (how top engineers ship thousands of PRs a month with coding agents)."
         }
       ]
     },
@@ -147,6 +147,18 @@
       ],
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
+        {
+          "title": "Hugging Face Memo Series",
+          "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "date": "Wed, 16 Dec 2026 12:20:44 GMT",
+          "note": ""
+        },
+        {
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "link": "https://huggingface.co/blog/tokenizers-v1-release",
+          "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
         {
           "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
           "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -181,18 +193,6 @@
           "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "link": "https://huggingface.co/blog/training-swarms-part-2",
           "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "link": "https://huggingface.co/blog/hf-s3ream",
-          "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Training the next Olmo with Google Cloud TPUs",
-          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "date": "Thu, 10 Dec 2026 15:05:52 GMT",
           "note": ""
         }
       ]
