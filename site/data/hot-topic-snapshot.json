@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T06:17:35.012130+00:00",
+    "generated_at": "2026-12-18T05:41:58.917333+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月16号 16:08AI 日报AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4查看日报",
-        "link": "https://www.aibase.com/daily/32938"
+        "title": "2026年12月17号 16:35AI 日报AI日报：腾讯混元发布Hy Image3.5；HappyWan上线4K模式；Meta 发布 Muse Video 2查看日报",
+        "link": "https://www.aibase.com/daily/32965"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4",
-          "link": "https://www.aibase.com/news/32938",
-          "date": "2026年12月16号 16:08",
+          "title": "AI日报：腾讯混元发布Hy Image3.5；HappyWan上线4K模式；Meta 发布 Muse Video 2",
+          "link": "https://www.aibase.com/news/32965",
+          "date": "2026年12月17号 16:35",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌DeepMind发布音乐模型Lyria4，支持生成5分钟歌曲及分轨编辑",
-          "link": "https://www.aibase.com/news/32936",
-          "date": "2026年12月16号 16:08",
+          "title": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
+          "link": "https://www.aibase.com/news/32963",
+          "date": "2026年12月17号 16:35",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
-          "link": "https://www.aibase.com/news/32934",
-          "date": "2026年12月16号 16:08",
+          "title": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
+          "link": "https://www.aibase.com/news/32959",
+          "date": "2026年12月17号 16:35",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "自研推理芯片亮出 17 倍能效，OpenAI 正面硬刚英伟达",
-          "link": "https://www.aibase.com/news/32930",
-          "date": "2026年12月16号 16:08",
+          "title": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
+          "link": "https://www.aibase.com/news/32958",
+          "date": "2026年12月17号 16:35",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
-          "link": "https://www.aibase.com/news/32928",
-          "date": "2026年12月16号 16:08",
+          "title": "谷歌给 Gemini Notebook 音频概览加音乐与多讲述者：沉浸式测试版上线",
+          "link": "https://www.aibase.com/news/32955",
+          "date": "2026年12月17号 16:35",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "百度文心智能体平台宣布12月31日停止运营，相关服务将全面下线",
-          "link": "https://www.aibase.com/news/32927",
-          "date": "2026年12月16号 16:08",
+          "title": "腾讯混元发布Hy Image3.5:综合能力较preview提升超30%，2K图0.20元/张",
+          "link": "https://www.aibase.com/news/32954",
+          "date": "2026年12月17号 16:35",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
-          "link": "https://www.aibase.com/news/32925",
-          "date": "2026年12月16号 16:08",
+          "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+          "link": "https://www.aibase.com/news/32951",
+          "date": "2026年12月17号 16:35",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "端到端延迟低至 120 毫秒，谷歌发布 Gemini Decision 2 前沿决策模型",
-          "link": "https://www.aibase.com/news/32918",
-          "date": "2026年12月16号 16:08",
+          "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
+          "link": "https://www.aibase.com/news/32942",
+          "date": "2026年12月17号 16:35",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "Ring Attention in LLMs",
+          "link": "https://blog.dailydoseofds.com/p/ring-attention-in-llms",
+          "date": "Fri, 18 Dec 2026 00:28:55 GMT",
+          "note": "...explained visually."
+        },
         {
           "title": "How Production LLMs Reason Better At Inference Time",
           "link": "https://blog.dailydoseofds.com/p/how-production-llms-reason-better-729",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/your-agents-need-a-discord-not-a",
           "date": "Tue, 08 Dec 2026 19:41:16 GMT",
           "note": "...explained visually (everything you need to understand about bringing your team's agents into one conversation, while the decisions stay with people)."
-        },
-        {
-          "title": "How Constrained Decoding Works",
-          "link": "https://blog.dailydoseofds.com/p/how-constrained-decoding-works",
-          "date": "Mon, 07 Dec 2026 22:59:01 GMT",
-          "note": "How an inference engine makes an LLM follow your schema."
         }
       ]
     },
@@ -148,6 +148,36 @@
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
         {
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+          "note": ""
+        },
+        {
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "date": "Thu, 17 Dec 2026 19:24:18 GMT",
+          "note": ""
+        },
+        {
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "date": "Thu, 17 Dec 2026 17:52:43 GMT",
+          "note": ""
+        },
+        {
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "link": "https://huggingface.co/blog/smolswarm",
+          "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
           "title": "Hugging Face Memo Series",
           "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
           "date": "Wed, 16 Dec 2026 12:20:44 GMT",
@@ -160,39 +190,9 @@
           "note": ""
         },
         {
-          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-          "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-          "date": "Tue, 15 Dec 2026 18:00:53 GMT",
-          "note": ""
-        },
-        {
           "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
           "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
           "date": "Tue, 15 Dec 2026 15:47:52 GMT",
-          "note": ""
-        },
-        {
-          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "date": "Tue, 15 Dec 2026 15:13:08 GMT",
-          "note": ""
-        },
-        {
-          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-          "link": "https://huggingface.co/blog/diffusersjs",
-          "date": "Tue, 15 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "link": "https://huggingface.co/blog/phonon-small",
-          "date": "Tue, 15 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "link": "https://huggingface.co/blog/training-swarms-part-2",
-          "date": "Fri, 11 Dec 2026 00:00:00 GMT",
           "note": ""
         }
       ]
