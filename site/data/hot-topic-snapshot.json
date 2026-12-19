@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T05:41:58.917333+00:00",
+    "generated_at": "2026-12-19T05:31:08.942374+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月17号 16:35AI 日报AI日报：腾讯混元发布Hy Image3.5；HappyWan上线4K模式；Meta 发布 Muse Video 2查看日报",
-        "link": "https://www.aibase.com/daily/32965"
+        "title": "2026年12月18号 16:24AI 日报AI日报：Meta发布Muse Realtime Voice；B站网页内容发布平台Toy公测；Suno推出免提示混音功能查看日报",
+        "link": "https://www.aibase.com/daily/32987"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：腾讯混元发布Hy Image3.5；HappyWan上线4K模式；Meta 发布 Muse Video 2",
-          "link": "https://www.aibase.com/news/32965",
-          "date": "2026年12月17号 16:35",
+          "title": "AI日报：Meta发布Muse Realtime Voice；B站网页内容发布平台Toy公测；Suno推出免提示混音功能",
+          "link": "https://www.aibase.com/news/32987",
+          "date": "2026年12月18号 16:24",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-          "link": "https://www.aibase.com/news/32963",
-          "date": "2026年12月17号 16:35",
+          "title": "ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用",
+          "link": "https://www.aibase.com/news/32984",
+          "date": "2026年12月18号 16:24",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
-          "link": "https://www.aibase.com/news/32959",
-          "date": "2026年12月17号 16:35",
+          "title": "马斯克披露 Grok 路线图:Grok4.8下周发布，Grok4.9约三至四周后推出",
+          "link": "https://www.aibase.com/news/32983",
+          "date": "2026年12月18号 16:24",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-          "link": "https://www.aibase.com/news/32958",
-          "date": "2026年12月17号 16:35",
+          "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+          "link": "https://www.aibase.com/news/32977",
+          "date": "2026年12月18号 16:24",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌给 Gemini Notebook 音频概览加音乐与多讲述者：沉浸式测试版上线",
-          "link": "https://www.aibase.com/news/32955",
-          "date": "2026年12月17号 16:35",
+          "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+          "link": "https://www.aibase.com/news/32976",
+          "date": "2026年12月18号 16:24",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯混元发布Hy Image3.5:综合能力较preview提升超30%，2K图0.20元/张",
-          "link": "https://www.aibase.com/news/32954",
-          "date": "2026年12月17号 16:35",
+          "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
+          "link": "https://www.aibase.com/news/32970",
+          "date": "2026年12月18号 16:24",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
-          "link": "https://www.aibase.com/news/32951",
-          "date": "2026年12月17号 16:35",
+          "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+          "link": "https://www.aibase.com/news/32969",
+          "date": "2026年12月18号 16:24",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-          "link": "https://www.aibase.com/news/32942",
-          "date": "2026年12月17号 16:35",
+          "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
+          "link": "https://www.aibase.com/news/32968",
+          "date": "2026年12月18号 16:24",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "10 LLM Latency and Throughput Metrics",
+          "link": "https://blog.dailydoseofds.com/p/10-llm-latency-and-throughput-metrics",
+          "date": "Fri, 18 Dec 2026 22:27:02 GMT",
+          "note": "...must-know for AI engineers."
+        },
         {
           "title": "Ring Attention in LLMs",
           "link": "https://blog.dailydoseofds.com/p/ring-attention-in-llms",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/how-hnsw-works-clearly-explained",
           "date": "Wed, 09 Dec 2026 23:46:37 GMT",
           "note": "...explained visually (a popular LLM interview question, plus what changes when HNSW runs in production)."
-        },
-        {
-          "title": "Your Agents Need a Discord, Not a Terminal",
-          "link": "https://blog.dailydoseofds.com/p/your-agents-need-a-discord-not-a",
-          "date": "Tue, 08 Dec 2026 19:41:16 GMT",
-          "note": "...explained visually (everything you need to understand about bringing your team's agents into one conversation, while the decisions stay with people)."
         }
       ]
     },
@@ -151,6 +151,12 @@
           "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
           "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+          "note": ""
+        },
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "date": "Fri, 18 Dec 2026 00:00:00 GMT",
           "note": ""
         },
         {
@@ -187,12 +193,6 @@
           "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
           "link": "https://huggingface.co/blog/tokenizers-v1-release",
           "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-          "date": "Tue, 15 Dec 2026 15:47:52 GMT",
           "note": ""
         }
       ]
