@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T05:59:03.270936+00:00",
+    "generated_at": "2026-12-22T06:53:30.825575+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月18号 16:24AI 日报AI日报：Meta发布Muse Realtime Voice；B站网页内容发布平台Toy公测；Suno推出免提示混音功能查看日报",
-        "link": "https://www.aibase.com/daily/32987"
+        "title": "2026年12月21号 16:06AI 日报AI日报：美团推个人智能体App“小美”；百度搜索资源平台上线“百度收录 Skill”；腾讯设计Ardot登陆WorkBuddy查看日报",
+        "link": "https://www.aibase.com/daily/33019"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：Meta发布Muse Realtime Voice；B站网页内容发布平台Toy公测；Suno推出免提示混音功能",
-          "link": "https://www.aibase.com/news/32987",
-          "date": "2026年12月18号 16:24",
+          "title": "AI日报：美团推个人智能体App“小美”；百度搜索资源平台上线“百度收录 Skill”；腾讯设计Ardot登陆WorkBuddy",
+          "link": "https://www.aibase.com/news/33019",
+          "date": "2026年12月21号 16:06",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用",
-          "link": "https://www.aibase.com/news/32984",
-          "date": "2026年12月18号 16:24",
+          "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
+          "link": "https://www.aibase.com/news/33017",
+          "date": "2026年12月21号 16:06",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "马斯克披露 Grok 路线图:Grok4.8下周发布，Grok4.9约三至四周后推出",
-          "link": "https://www.aibase.com/news/32983",
-          "date": "2026年12月18号 16:24",
+          "title": "美团上线小美 App，一句话搞定外卖打车与订座",
+          "link": "https://www.aibase.com/news/33014",
+          "date": "2026年12月21号 16:06",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
-          "link": "https://www.aibase.com/news/32977",
-          "date": "2026年12月18号 16:24",
+          "title": "百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额",
+          "link": "https://www.aibase.com/news/33013",
+          "date": "2026年12月21号 16:06",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
-          "link": "https://www.aibase.com/news/32976",
-          "date": "2026年12月18号 16:24",
+          "title": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+          "link": "https://www.aibase.com/news/33010",
+          "date": "2026年12月21号 16:06",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
-          "link": "https://www.aibase.com/news/32970",
-          "date": "2026年12月18号 16:24",
+          "title": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+          "link": "https://www.aibase.com/news/33009",
+          "date": "2026年12月21号 16:06",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
-          "link": "https://www.aibase.com/news/32969",
-          "date": "2026年12月18号 16:24",
+          "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+          "link": "https://www.aibase.com/news/33008",
+          "date": "2026年12月21号 16:06",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
-          "link": "https://www.aibase.com/news/32968",
-          "date": "2026年12月18号 16:24",
+          "title": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+          "link": "https://www.aibase.com/news/32997",
+          "date": "2026年12月21号 16:06",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "Build an AI Software Factory with Claude Code and Codex",
+          "link": "https://blog.dailydoseofds.com/p/build-an-ai-software-factory-with",
+          "date": "Mon, 21 Dec 2026 23:40:15 GMT",
+          "note": "...using HarnessRouter and the Unified Harness Protocol (UHP) so different coding agents plan, build, review, and merge together."
+        },
         {
           "title": "Get Free Lifetime Access to Our Premium Resources",
           "link": "https://blog.dailydoseofds.com/p/get-free-lifetime-access-to-our-premium-996",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/4-stages-of-training-llms-from-scratch-f5e",
           "date": "Fri, 11 Dec 2026 23:30:11 GMT",
           "note": "...explained with visuals."
-        },
-        {
-          "title": "The life of one request inside vLLM",
-          "link": "https://blog.dailydoseofds.com/p/the-life-of-one-request-inside-vllm",
-          "date": "Thu, 10 Dec 2026 21:32:48 GMT",
-          "note": "..explained with production tips."
         }
       ]
     },
@@ -148,9 +148,15 @@
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
         {
-          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "note": ""
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "date": "Mon, 21 Dec 2026 17:08:49 GMT",
           "note": ""
         },
         {
@@ -187,12 +193,6 @@
           "title": "Hugging Face Memo Series",
           "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
           "date": "Wed, 16 Dec 2026 12:20:44 GMT",
-          "note": ""
-        },
-        {
-          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-          "link": "https://huggingface.co/blog/tokenizers-v1-release",
-          "date": "Wed, 16 Dec 2026 00:00:00 GMT",
           "note": ""
         }
       ]
