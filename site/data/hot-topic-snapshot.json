@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T06:53:30.825575+00:00",
+    "generated_at": "2026-12-23T06:21:23.292166+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月21号 16:06AI 日报AI日报：美团推个人智能体App“小美”；百度搜索资源平台上线“百度收录 Skill”；腾讯设计Ardot登陆WorkBuddy查看日报",
-        "link": "https://www.aibase.com/daily/33019"
+        "title": "2026年12月22号 16:28AI 日报AI日报：月之暗面发布Kimi K3.2Flash；DeepSeek或将推C端付费功能；昆仑万维发布音乐模型Mureka V9.6查看日报",
+        "link": "https://www.aibase.com/daily/33048"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：美团推个人智能体App“小美”；百度搜索资源平台上线“百度收录 Skill”；腾讯设计Ardot登陆WorkBuddy",
-          "link": "https://www.aibase.com/news/33019",
-          "date": "2026年12月21号 16:06",
+          "title": "AI日报：月之暗面发布Kimi K3.2Flash；DeepSeek或将推C端付费功能；昆仑万维发布音乐模型Mureka V9.6",
+          "link": "https://www.aibase.com/news/33048",
+          "date": "2026年12月22号 16:28",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
-          "link": "https://www.aibase.com/news/33017",
-          "date": "2026年12月21号 16:06",
+          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+          "link": "https://www.aibase.com/news/33042",
+          "date": "2026年12月22号 16:28",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "美团上线小美 App，一句话搞定外卖打车与订座",
-          "link": "https://www.aibase.com/news/33014",
-          "date": "2026年12月21号 16:06",
+          "title": "昆仑万维发布Mureka V9.6，重回AA人声榜全球第一、器乐榜第二",
+          "link": "https://www.aibase.com/news/33040",
+          "date": "2026年12月22号 16:28",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额",
-          "link": "https://www.aibase.com/news/33013",
-          "date": "2026年12月21号 16:06",
+          "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
+          "link": "https://www.aibase.com/news/33037",
+          "date": "2026年12月22号 16:28",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
-          "link": "https://www.aibase.com/news/33010",
-          "date": "2026年12月21号 16:06",
+          "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
+          "link": "https://www.aibase.com/news/33036",
+          "date": "2026年12月22号 16:28",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
-          "link": "https://www.aibase.com/news/33009",
-          "date": "2026年12月21号 16:06",
+          "title": "躺着也能管 AI 写代码！谷歌 Antigravity 原生 App 登陆双端",
+          "link": "https://www.aibase.com/news/33033",
+          "date": "2026年12月22号 16:28",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
-          "link": "https://www.aibase.com/news/33008",
-          "date": "2026年12月21号 16:06",
+          "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
+          "link": "https://www.aibase.com/news/33029",
+          "date": "2026年12月22号 16:28",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
-          "link": "https://www.aibase.com/news/32997",
-          "date": "2026年12月21号 16:06",
+          "title": "加量不加价！Claude 连发两款新模型，一句话能做 3D 打印件",
+          "link": "https://www.aibase.com/news/33028",
+          "date": "2026年12月22号 16:28",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "Six Key Metrics for AI Agent Evaluation",
+          "link": "https://blog.dailydoseofds.com/p/six-key-metrics-for-ai-agent-evaluation-8ae",
+          "date": "Wed, 23 Dec 2026 00:19:36 GMT",
+          "note": "...explained with code!"
+        },
         {
           "title": "Build an AI Software Factory with Claude Code and Codex",
           "link": "https://blog.dailydoseofds.com/p/build-an-ai-software-factory-with",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/agent-loop-vs-harness-vs-factory",
           "date": "Mon, 14 Dec 2026 22:48:12 GMT",
           "note": "...and what each layer does for a coding agent."
-        },
-        {
-          "title": "4 Stages of Training LLMs from Scratch",
-          "link": "https://blog.dailydoseofds.com/p/4-stages-of-training-llms-from-scratch-f5e",
-          "date": "Fri, 11 Dec 2026 23:30:11 GMT",
-          "note": "...explained with visuals."
         }
       ]
     },
