@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T06:21:23.292166+00:00",
+    "generated_at": "2026-12-24T06:30:16.786445+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月22号 16:28AI 日报AI日报：月之暗面发布Kimi K3.2Flash；DeepSeek或将推C端付费功能；昆仑万维发布音乐模型Mureka V9.6查看日报",
-        "link": "https://www.aibase.com/daily/33048"
+        "title": "2026年12月23号 16:19AI 日报AI日报：李飞飞团队发布3D世界模型Martel；ChatGPT 打通微软 Office 聊天记录；谷歌开源 GNM 数字人生态查看日报",
+        "link": "https://www.aibase.com/daily/33072"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：月之暗面发布Kimi K3.2Flash；DeepSeek或将推C端付费功能；昆仑万维发布音乐模型Mureka V9.6",
-          "link": "https://www.aibase.com/news/33048",
-          "date": "2026年12月22号 16:28",
+          "title": "AI日报：李飞飞团队发布3D世界模型Martel；ChatGPT 打通微软 Office 聊天记录；谷歌开源 GNM 数字人生态",
+          "link": "https://www.aibase.com/news/33072",
+          "date": "2026年12月23号 16:19",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-          "link": "https://www.aibase.com/news/33042",
-          "date": "2026年12月22号 16:28",
+          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "link": "https://www.aibase.com/news/33071",
+          "date": "2026年12月23号 16:19",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "昆仑万维发布Mureka V9.6，重回AA人声榜全球第一、器乐榜第二",
-          "link": "https://www.aibase.com/news/33040",
-          "date": "2026年12月22号 16:28",
+          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+          "link": "https://www.aibase.com/news/33070",
+          "date": "2026年12月23号 16:19",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
-          "link": "https://www.aibase.com/news/33037",
-          "date": "2026年12月22号 16:28",
+          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+          "link": "https://www.aibase.com/news/33068",
+          "date": "2026年12月23号 16:19",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
-          "link": "https://www.aibase.com/news/33036",
-          "date": "2026年12月22号 16:28",
+          "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "link": "https://www.aibase.com/news/33063",
+          "date": "2026年12月23号 16:19",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "躺着也能管 AI 写代码！谷歌 Antigravity 原生 App 登陆双端",
-          "link": "https://www.aibase.com/news/33033",
-          "date": "2026年12月22号 16:28",
+          "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+          "link": "https://www.aibase.com/news/33061",
+          "date": "2026年12月23号 16:19",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
-          "link": "https://www.aibase.com/news/33029",
-          "date": "2026年12月22号 16:28",
+          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "link": "https://www.aibase.com/news/33057",
+          "date": "2026年12月23号 16:19",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "加量不加价！Claude 连发两款新模型，一句话能做 3D 打印件",
-          "link": "https://www.aibase.com/news/33028",
-          "date": "2026年12月22号 16:28",
+          "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+          "link": "https://www.aibase.com/news/33052",
+          "date": "2026年12月23号 16:19",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "Your Agent Harness Should Repair Itself",
+          "link": "https://blog.dailydoseofds.com/p/your-agent-harness-should-repair-1d4",
+          "date": "Wed, 23 Dec 2026 23:22:34 GMT",
+          "note": "...covered with an open-source solution."
+        },
         {
           "title": "Six Key Metrics for AI Agent Evaluation",
           "link": "https://blog.dailydoseofds.com/p/six-key-metrics-for-ai-agent-evaluation-8ae",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/the-next-chapter-of-agent-memory",
           "date": "Tue, 15 Dec 2026 21:59:43 GMT",
           "note": "78.5% fewer input tokens with Redis Iris."
-        },
-        {
-          "title": "Agent Loop vs. Harness vs. Factory",
-          "link": "https://blog.dailydoseofds.com/p/agent-loop-vs-harness-vs-factory",
-          "date": "Mon, 14 Dec 2026 22:48:12 GMT",
-          "note": "...and what each layer does for a coding agent."
         }
       ]
     },
