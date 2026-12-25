@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T06:30:16.786445+00:00",
+    "generated_at": "2026-12-25T06:38:38.127816+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月23号 16:19AI 日报AI日报：李飞飞团队发布3D世界模型Martel；ChatGPT 打通微软 Office 聊天记录；谷歌开源 GNM 数字人生态查看日报",
-        "link": "https://www.aibase.com/daily/33072"
+        "title": "2026年12月24号 16:21AI 日报AI日报：Seedance2.6上线即梦；腾讯混元开源 Hy4.1flash；ChatGPT 与 Codex 上线原生声音生成功能查看日报",
+        "link": "https://www.aibase.com/daily/33097"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：李飞飞团队发布3D世界模型Martel；ChatGPT 打通微软 Office 聊天记录；谷歌开源 GNM 数字人生态",
-          "link": "https://www.aibase.com/news/33072",
-          "date": "2026年12月23号 16:19",
+          "title": "AI日报：Seedance2.6上线即梦；腾讯混元开源 Hy4.1flash；ChatGPT 与 Codex 上线原生声音生成功能",
+          "link": "https://www.aibase.com/news/33097",
+          "date": "2026年12月24号 16:21",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
-          "link": "https://www.aibase.com/news/33071",
-          "date": "2026年12月23号 16:19",
+          "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+          "link": "https://www.aibase.com/news/33095",
+          "date": "2026年12月24号 16:21",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "link": "https://www.aibase.com/news/33070",
-          "date": "2026年12月23号 16:19",
+          "title": "腾讯混元发布并开源 Hy4.1flash:单任务成本降约83%",
+          "link": "https://www.aibase.com/news/33091",
+          "date": "2026年12月24号 16:21",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "link": "https://www.aibase.com/news/33068",
-          "date": "2026年12月23号 16:19",
+          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "link": "https://www.aibase.com/news/33088",
+          "date": "2026年12月24号 16:21",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
-          "link": "https://www.aibase.com/news/33063",
-          "date": "2026年12月23号 16:19",
+          "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+          "link": "https://www.aibase.com/news/33083",
+          "date": "2026年12月24号 16:21",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "link": "https://www.aibase.com/news/33061",
-          "date": "2026年12月23号 16:19",
+          "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+          "link": "https://www.aibase.com/news/33082",
+          "date": "2026年12月24号 16:21",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-          "link": "https://www.aibase.com/news/33057",
-          "date": "2026年12月23号 16:19",
+          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "link": "https://www.aibase.com/news/33080",
+          "date": "2026年12月24号 16:21",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
-          "link": "https://www.aibase.com/news/33052",
-          "date": "2026年12月23号 16:19",
+          "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "link": "https://www.aibase.com/news/33075",
+          "date": "2026年12月24号 16:21",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "How to Build Permission-Aware RAG Systems",
+          "link": "https://blog.dailydoseofds.com/p/how-to-build-permission-aware-rag",
+          "date": "Thu, 24 Dec 2026 23:39:00 GMT",
+          "note": "4 techniques used in real-world systems, explained visually."
+        },
         {
           "title": "Your Agent Harness Should Repair Itself",
           "link": "https://blog.dailydoseofds.com/p/your-agent-harness-should-repair-1d4",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/how-production-llms-reason-better-729",
           "date": "Wed, 16 Dec 2026 23:20:02 GMT",
           "note": "8 techniques, explained visually."
-        },
-        {
-          "title": "The Next Chapter of Agent Memory!",
-          "link": "https://blog.dailydoseofds.com/p/the-next-chapter-of-agent-memory",
-          "date": "Tue, 15 Dec 2026 21:59:43 GMT",
-          "note": "78.5% fewer input tokens with Redis Iris."
         }
       ]
     },
