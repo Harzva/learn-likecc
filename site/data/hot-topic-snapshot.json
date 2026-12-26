@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T06:38:38.127816+00:00",
+    "generated_at": "2026-12-26T06:22:34.703662+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月24号 16:21AI 日报AI日报：Seedance2.6上线即梦；腾讯混元开源 Hy4.1flash；ChatGPT 与 Codex 上线原生声音生成功能查看日报",
-        "link": "https://www.aibase.com/daily/33097"
+        "title": "2026年12月25号 16:22AI 日报AI日报：智谱开源GLM-5.4；蚂蚁灵光上线“AI许愿”；OpenAI 要建 AI 转型学院查看日报",
+        "link": "https://www.aibase.com/daily/33121"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：Seedance2.6上线即梦；腾讯混元开源 Hy4.1flash；ChatGPT 与 Codex 上线原生声音生成功能",
-          "link": "https://www.aibase.com/news/33097",
-          "date": "2026年12月24号 16:21",
+          "title": "AI日报：智谱开源GLM-5.4；蚂蚁灵光上线“AI许愿”；OpenAI 要建 AI 转型学院",
+          "link": "https://www.aibase.com/news/33121",
+          "date": "2026年12月25号 16:22",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
-          "link": "https://www.aibase.com/news/33095",
-          "date": "2026年12月24号 16:21",
+          "title": "Devin发布iOS手机端，写代码不必守着电脑",
+          "link": "https://www.aibase.com/news/33120",
+          "date": "2026年12月25号 16:22",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯混元发布并开源 Hy4.1flash:单任务成本降约83%",
-          "link": "https://www.aibase.com/news/33091",
-          "date": "2026年12月24号 16:21",
+          "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+          "link": "https://www.aibase.com/news/33119",
+          "date": "2026年12月25号 16:22",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-          "link": "https://www.aibase.com/news/33088",
-          "date": "2026年12月24号 16:21",
+          "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
+          "link": "https://www.aibase.com/news/33118",
+          "date": "2026年12月25号 16:22",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
-          "link": "https://www.aibase.com/news/33083",
-          "date": "2026年12月24号 16:21",
+          "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
+          "link": "https://www.aibase.com/news/33110",
+          "date": "2026年12月25号 16:22",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
-          "link": "https://www.aibase.com/news/33082",
-          "date": "2026年12月24号 16:21",
+          "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
+          "link": "https://www.aibase.com/news/33109",
+          "date": "2026年12月25号 16:22",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
-          "link": "https://www.aibase.com/news/33080",
-          "date": "2026年12月24号 16:21",
+          "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
+          "link": "https://www.aibase.com/news/33106",
+          "date": "2026年12月25号 16:22",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
-          "link": "https://www.aibase.com/news/33075",
-          "date": "2026年12月24号 16:21",
+          "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
+          "link": "https://www.aibase.com/news/33100",
+          "date": "2026年12月25号 16:22",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
