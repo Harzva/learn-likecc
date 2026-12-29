@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T07:07:46.277923+00:00",
+    "generated_at": "2026-12-29T07:30:05.552995+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月25号 16:22AI 日报AI日报：智谱开源GLM-5.4；蚂蚁灵光上线“AI许愿”；OpenAI 要建 AI 转型学院查看日报",
-        "link": "https://www.aibase.com/daily/33121"
+        "title": "2026年12月28号 16:20AI 日报AI日报：我国人工智能法草案提请审议；阿里发布 HappyShrimp2.0查看日报",
+        "link": "https://www.aibase.com/daily/43140"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：智谱开源GLM-5.4；蚂蚁灵光上线“AI许愿”；OpenAI 要建 AI 转型学院",
-          "link": "https://www.aibase.com/news/33121",
-          "date": "2026年12月25号 16:22",
+          "title": "AI日报：我国人工智能法草案提请审议；阿里发布 HappyShrimp2.0",
+          "link": "https://www.aibase.com/news/43140",
+          "date": "2026年12月28号 16:20",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Devin发布iOS手机端，写代码不必守着电脑",
-          "link": "https://www.aibase.com/news/33120",
-          "date": "2026年12月25号 16:22",
+          "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "link": "https://www.aibase.com/news/43139",
+          "date": "2026年12月28号 16:20",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
-          "link": "https://www.aibase.com/news/33119",
-          "date": "2026年12月25号 16:22",
+          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "link": "https://www.aibase.com/news/43138",
+          "date": "2026年12月28号 16:20",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
-          "link": "https://www.aibase.com/news/33118",
-          "date": "2026年12月25号 16:22",
+          "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+          "link": "https://www.aibase.com/news/43133",
+          "date": "2026年12月28号 16:20",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "link": "https://www.aibase.com/news/33110",
-          "date": "2026年12月25号 16:22",
+          "title": "我国人工智能法草案今日提请审议",
+          "link": "https://www.aibase.com/news/43132",
+          "date": "2026年12月28号 16:20",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "link": "https://www.aibase.com/news/33109",
-          "date": "2026年12月25号 16:22",
+          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "link": "https://www.aibase.com/news/43128",
+          "date": "2026年12月28号 16:20",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-          "link": "https://www.aibase.com/news/33106",
-          "date": "2026年12月25号 16:22",
+          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "link": "https://www.aibase.com/news/43125",
+          "date": "2026年12月28号 16:20",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
-          "link": "https://www.aibase.com/news/33100",
-          "date": "2026年12月25号 16:22",
+          "title": "阿里发布 HappyShrimp2.0:人声模仿、全能参考、精细编辑、10分钟长曲四大能力，同步开放 API",
+          "link": "https://www.aibase.com/news/33122",
+          "date": "2026年12月28号 16:20",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "Why Small Models Alone Don't Reduce Inference Costs",
+          "link": "https://blog.dailydoseofds.com/p/why-small-models-alone-dont-reduce-285",
+          "date": "Mon, 28 Dec 2026 22:17:14 GMT",
+          "note": "A complete guide to build production-grade SLM pipelines."
+        },
         {
           "title": "How to Build Permission-Aware RAG Systems",
           "link": "https://blog.dailydoseofds.com/p/how-to-build-permission-aware-rag",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/ring-attention-in-llms",
           "date": "Fri, 18 Dec 2026 00:28:55 GMT",
           "note": "...explained visually."
-        },
-        {
-          "title": "How Production LLMs Reason Better At Inference Time",
-          "link": "https://blog.dailydoseofds.com/p/how-production-llms-reason-better-729",
-          "date": "Wed, 16 Dec 2026 23:20:02 GMT",
-          "note": "8 techniques, explained visually."
         }
       ]
     },
