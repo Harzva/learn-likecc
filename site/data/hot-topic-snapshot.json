@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T07:30:05.552995+00:00",
+    "generated_at": "2026-12-30T06:56:45.608200+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月28号 16:20AI 日报AI日报：我国人工智能法草案提请审议；阿里发布 HappyShrimp2.0查看日报",
-        "link": "https://www.aibase.com/daily/43140"
+        "title": "2026年12月29号 16:26AI 日报AI日报：腾讯混元开源Hypa；Kimi K3.2Flash API上线；Codex Cloud 上线手机端实时预览查看日报",
+        "link": "https://www.aibase.com/daily/43168"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：我国人工智能法草案提请审议；阿里发布 HappyShrimp2.0",
-          "link": "https://www.aibase.com/news/43140",
-          "date": "2026年12月28号 16:20",
+          "title": "AI日报：腾讯混元开源Hypa；Kimi K3.2Flash API上线；Codex Cloud 上线手机端实时预览",
+          "link": "https://www.aibase.com/news/43168",
+          "date": "2026年12月29号 16:26",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
-          "link": "https://www.aibase.com/news/43139",
-          "date": "2026年12月28号 16:20",
+          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "link": "https://www.aibase.com/news/43167",
+          "date": "2026年12月29号 16:26",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "link": "https://www.aibase.com/news/43138",
-          "date": "2026年12月28号 16:20",
+          "title": "高盛预测 AI 年化支出逼近 1.4 万亿美元，2028 年将迎盈利大考",
+          "link": "https://www.aibase.com/news/43163",
+          "date": "2026年12月29号 16:26",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
-          "link": "https://www.aibase.com/news/43133",
-          "date": "2026年12月28号 16:20",
+          "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+          "link": "https://www.aibase.com/news/43160",
+          "date": "2026年12月29号 16:26",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "我国人工智能法草案今日提请审议",
-          "link": "https://www.aibase.com/news/43132",
-          "date": "2026年12月28号 16:20",
+          "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
+          "link": "https://www.aibase.com/news/43151",
+          "date": "2026年12月29号 16:26",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
-          "link": "https://www.aibase.com/news/43128",
-          "date": "2026年12月28号 16:20",
+          "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+          "link": "https://www.aibase.com/news/43148",
+          "date": "2026年12月29号 16:26",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
-          "link": "https://www.aibase.com/news/43125",
-          "date": "2026年12月28号 16:20",
+          "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
+          "link": "https://www.aibase.com/news/43146",
+          "date": "2026年12月29号 16:26",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "阿里发布 HappyShrimp2.0:人声模仿、全能参考、精细编辑、10分钟长曲四大能力，同步开放 API",
-          "link": "https://www.aibase.com/news/33122",
-          "date": "2026年12月28号 16:20",
+          "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+          "link": "https://www.aibase.com/news/43144",
+          "date": "2026年12月29号 16:26",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -84,6 +84,12 @@
       ],
       "notes": "RSS 友好，适合稳定抓取英文数据/Agent/RAG 向热点文章。",
       "items": [
+        {
+          "title": "How vLLM works, step by step",
+          "link": "https://blog.dailydoseofds.com/p/how-vllm-works-step-by-step",
+          "date": "Wed, 30 Dec 2026 00:30:45 GMT",
+          "note": "...explained with visuals."
+        },
         {
           "title": "Why Small Models Alone Don't Reduce Inference Costs",
           "link": "https://blog.dailydoseofds.com/p/why-small-models-alone-dont-reduce-285",
@@ -125,12 +131,6 @@
           "link": "https://blog.dailydoseofds.com/p/10-llm-latency-and-throughput-metrics",
           "date": "Fri, 18 Dec 2026 22:27:02 GMT",
           "note": "...must-know for AI engineers."
-        },
-        {
-          "title": "Ring Attention in LLMs",
-          "link": "https://blog.dailydoseofds.com/p/ring-attention-in-llms",
-          "date": "Fri, 18 Dec 2026 00:28:55 GMT",
-          "note": "...explained visually."
         }
       ]
     },
