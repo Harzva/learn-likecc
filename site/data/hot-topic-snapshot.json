@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T06:58:58.586042+00:00",
+    "generated_at": "2027-01-01T07:23:33.118727+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -11,8 +11,8 @@
       "kind": "aibase-daily",
       "source_url": "https://www.aibase.com/zh/daily",
       "current_issue": {
-        "title": "2026年12月29号 16:26AI 日报AI日报：腾讯混元开源Hypa；Kimi K3.2Flash API上线；Codex Cloud 上线手机端实时预览查看日报",
-        "link": "https://www.aibase.com/daily/43168"
+        "title": "2026年12月31号 17:00AI 日报AI日报：WorkBuddy上线DeepSeek与智谱Flash新模型；GPT-6.3 Astra 被曝疑似暗中降智；Anthropic 悄悄收集电脑信息查看日报",
+        "link": "https://www.aibase.com/daily/43218"
       },
       "route_hints": [
         "topic-hot-watch",
@@ -23,51 +23,51 @@
       "notes": "聚合式 AI 日报入口，适合快速 intake 国内产品、模型、平台级热点。",
       "items": [
         {
-          "title": "AI日报：腾讯混元开源Hypa；Kimi K3.2Flash API上线；Codex Cloud 上线手机端实时预览",
-          "link": "https://www.aibase.com/news/43168",
-          "date": "2026年12月29号 16:26",
+          "title": "AI日报：WorkBuddy上线DeepSeek与智谱Flash新模型；GPT-6.3 Astra 被曝疑似暗中降智；Anthropic 悄悄收集电脑信息",
+          "link": "https://www.aibase.com/news/43218",
+          "date": "2026年12月31号 17:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "link": "https://www.aibase.com/news/43167",
-          "date": "2026年12月29号 16:26",
+          "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+          "link": "https://www.aibase.com/news/43216",
+          "date": "2026年12月31号 17:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "高盛预测 AI 年化支出逼近 1.4 万亿美元，2028 年将迎盈利大考",
-          "link": "https://www.aibase.com/news/43163",
-          "date": "2026年12月29号 16:26",
+          "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
+          "link": "https://www.aibase.com/news/43215",
+          "date": "2026年12月31号 17:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
-          "link": "https://www.aibase.com/news/43160",
-          "date": "2026年12月29号 16:26",
+          "title": "桌宠变“间谍”？Anthropic 悄悄收集电脑信息引众怒后紧急停用",
+          "link": "https://www.aibase.com/news/43214",
+          "date": "2026年12月31号 17:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
-          "link": "https://www.aibase.com/news/43151",
-          "date": "2026年12月29号 16:26",
+          "title": "三款大模型集体限免，腾讯 WorkBuddy 加码抢占办公入口",
+          "link": "https://www.aibase.com/news/43212",
+          "date": "2026年12月31号 17:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
-          "link": "https://www.aibase.com/news/43148",
-          "date": "2026年12月29号 16:26",
+          "title": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
+          "link": "https://www.aibase.com/news/43209",
+          "date": "2026年12月31号 17:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
-          "link": "https://www.aibase.com/news/43146",
-          "date": "2026年12月29号 16:26",
+          "title": "Grok5提前开启小范围测试?马斯克称其部分表现已超现有公开模型",
+          "link": "https://www.aibase.com/news/43204",
+          "date": "2026年12月31号 17:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         },
         {
-          "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
-          "link": "https://www.aibase.com/news/43144",
-          "date": "2026年12月29号 16:26",
+          "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
+          "link": "https://www.aibase.com/news/43199",
+          "date": "2026年12月31号 17:00",
           "note": "来自 AIbase 日报聚合页，适合做热点 intake 与后续路由。"
         }
       ]
@@ -148,6 +148,12 @@
       "notes": "官方博客 RSS，适合补模型发布、embedding/reranker、infra 与开源生态向热点。",
       "items": [
         {
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "link": "https://huggingface.co/blog/agentic-resource-discovery",
+          "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+          "note": ""
+        },
+        {
           "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
           "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
           "date": "Mon, 21 Dec 2026 18:12:39 GMT",
@@ -187,12 +193,6 @@
           "title": "SmolSwarm: learning to collaborate through self-distillation",
           "link": "https://huggingface.co/blog/smolswarm",
           "date": "Thu, 17 Dec 2026 00:00:00 GMT",
-          "note": ""
-        },
-        {
-          "title": "Hugging Face Memo Series",
-          "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-          "date": "Wed, 16 Dec 2026 12:20:44 GMT",
           "note": ""
         }
       ]
