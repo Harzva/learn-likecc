@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T07:23:33.118727+00:00",
+    "generated_at": "2027-01-02T06:53:20.356042+00:00",
     "source_count": 3,
     "config": "site/data/hot-topic-sources.json"
   },
@@ -150,7 +150,7 @@
         {
           "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
           "link": "https://huggingface.co/blog/agentic-resource-discovery",
-          "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+          "date": "Thu, 31 Dec 2026 00:00:00 GMT",
           "note": ""
         },
         {
